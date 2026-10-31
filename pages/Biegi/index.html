@@ -1,77 +1,60 @@
 <!DOCTYPE html>
-<html>
-  <head>
-    <meta charset="UTF-8">
-    <title>Moje Zdjęcia</title>
-    <style>
-      /* Style dla elementów strony */
-      body {
-        font-family: sans-serif;
-        margin: 0;
-        padding: 0;
-        background-image: url(../pages/Biegi/img/1.jpg);
-			  background-size: cover;
-			  background-position: center;
-			  background-repeat: no-repeat;
-      }
-      h1 {
-        text-align: center;
-        margin-top: 50px;
-      }
-      #gallery {
-        display: flex;
-        flex-wrap: wrap;
-        justify-content: center;
-        margin: 50px;
-      }
-      .photo {
-        margin: 10px;
-        max-width: 300px;
-        box-shadow: 0 0 5px rgba(0, 0, 0, 0.3);
-      }
-      .photo img {
-        width: 100%;
-        height: auto;
-      }
-      .photo:hover {
-        transform: scale(1.1);
-        transition: transform 0.5s ease-in-out;
-        cursor: pointer;
-      }
-    </style>
-  </head>
-  <body>
-    <h1>Moje Zdjęcia</h1>
-    <div id="gallery">
-      <div class="photo">
-        <img src="img/1.jpg" alt="zdjęcie 1" onclick="enlarge(this)">
-      </div>
-      <div class="photo">
-        <img src="img/2.jpg" alt="zdjęcie 2" onclick="enlarge(this)">
-      </div>
-      <div class="photo">
-        <img src="img/3.jpg" alt="zdjęcie 3" onclick="enlarge(this)">
-      </div>
-      <div class="photo">
-        <img src="img/4.jpg" alt="zdjęcie 4" onclick="enlarge(this)">
-      </div>
-      <div class="photo">
-        <img src="img/5.jpg" alt="zdjęcie 5" onclick="enlarge(this)">
-      </div>
-      <div class="photo">
-        <img src="img/6.jpg" alt="zdjęcie 6" onclick="enlarge(this)">
-      </div>
-      <div class="photo">
-        <img src="img/7.jpg" alt="zdjęcie 7" onclick="enlarge(this)">
-      </div>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Bieganie — Olek Danczewski</title>
+<meta name="description" content="Treningi i starty w zawodach, w tym Bieg o Puchar Rektora Politechniki Rzeszowskiej (2022 i 2023).">
+<meta name="theme-color" content="#0a0e12">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Przejdź do treści</a>
 
-    </div>
-    <script>
-      function enlarge(photo) {
-        var imgSrc = photo.src;
-        var enlargedImg = window.open("", "enlargedImg", "height=600,width=600");
-        enlargedImg.document.write("<html><head><title>Moje Zdjęcia</title></head><body style='background-color: black; margin: 0;'><img src='" + imgSrc + "' style='max-width: 100%; max-height: 100%; margin: auto; display: block;'></body></html>");
-      }
-    </script>
-  </body>
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="logo" href="../../index.html">
+      <span class="logo-mark" aria-hidden="true">OD</span>
+      Olek Danczewski
+    </a>
+    <a class="nav-cta" href="https://vireston.pl/" target="_blank" rel="noopener">vireston.pl ↗</a>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+  <div class="gallery-head">
+    <a class="back" href="../../index.html#aktywnosc">← Wróć do portfolio</a>
+    <h1>Bieganie</h1>
+    <p>Treningi i starty w zawodach, w tym Bieg o Puchar Rektora Politechniki Rzeszowskiej (2022 i 2023).</p>
+  </div>
+  <div class="gallery">
+    <a href="img/1.jpg" data-lightbox="g"><img src="img/thumbs/1.jpg" alt="Bieganie — zdjęcie 1" loading="lazy"></a>
+    <a href="img/2.jpg" data-lightbox="g"><img src="img/thumbs/2.jpg" alt="Bieganie — zdjęcie 2" loading="lazy"></a>
+    <a href="img/3.jpg" data-lightbox="g"><img src="img/thumbs/3.jpg" alt="Bieganie — zdjęcie 3" loading="lazy"></a>
+    <a href="img/4.jpg" data-lightbox="g"><img src="img/thumbs/4.jpg" alt="Bieganie — zdjęcie 4" loading="lazy"></a>
+    <a href="img/5.jpg" data-lightbox="g"><img src="img/thumbs/5.jpg" alt="Bieganie — zdjęcie 5" loading="lazy"></a>
+    <a href="img/6.jpg" data-lightbox="g"><img src="img/thumbs/6.jpg" alt="Bieganie — zdjęcie 6" loading="lazy"></a>
+    <a href="img/7.jpg" data-lightbox="g"><img src="img/thumbs/7.jpg" alt="Bieganie — zdjęcie 7" loading="lazy"></a>
+    <a href="img/8.jpg" data-lightbox="g"><img src="img/thumbs/8.jpg" alt="Bieganie — zdjęcie 8" loading="lazy"></a>
+    <a href="img/9.jpg" data-lightbox="g"><img src="img/thumbs/9.jpg" alt="Bieganie — zdjęcie 9" loading="lazy"></a>
+    <a href="img/10.jpg" data-lightbox="g"><img src="img/thumbs/10.jpg" alt="Bieganie — zdjęcie 10" loading="lazy"></a>
+    <a href="img/11.jpg" data-lightbox="g"><img src="img/thumbs/11.jpg" alt="Bieganie — zdjęcie 11" loading="lazy"></a>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Olek Danczewski</span>
+    <span><a href="../../index.html">Portfolio</a> · <a href="https://vireston.pl/" target="_blank" rel="noopener">Vireston</a></span>
+  </div>
+</footer>
+
+<script src="../../assets/js/main.js"></script>
+</body>
 </html>

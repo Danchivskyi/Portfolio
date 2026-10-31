@@ -1,1035 +1,516 @@
 <!DOCTYPE html>
-<html>
-
+<html lang="pl">
 <head>
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
-    <title>Portfolio</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Olek Danczewski — Security Engineer i konsultant cyberbezpieczeństwa</title>
+<meta name="description" content="Portfolio Olka Danczewskiego, założyciela Vireston: Security Operations, SIEM/SOAR, EDR/XDR, Incident Response, bezpieczeństwo Microsoft Azure i M365, audyty ISO/IEC 27001. Projekty, certyfikaty i doświadczenie.">
+<link rel="canonical" href="https://danchivskyi.github.io/Portfolio/">
+<meta name="theme-color" content="#0a0e12">
 
-    <meta name="description" content="">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="profile">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:url" content="https://danchivskyi.github.io/Portfolio/">
+<meta property="og:title" content="Olek Danczewski — Security Engineer · Founder Vireston">
+<meta property="og:description" content="Security Operations, Incident Response, Cloud Security i audyty ISO/IEC 27001. Projekty, certyfikaty i doświadczenie.">
+<meta property="og:image" content="https://danchivskyi.github.io/Portfolio/img/olek-danczewski.jpg">
+<meta name="twitter:card" content="summary">
 
-    <link rel="stylesheet" href="css/bootstrap.min.css">
-    <link rel="stylesheet" href="css/bootstrap-theme.min.css">
-    <link rel="stylesheet" href="css/fontAwesome.css">
-    <link rel="stylesheet" href="css/light-box.css">
-    <link rel="stylesheet" href="css/templatemo-main.css">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/olek-danczewski.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
 
-    <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700,800" rel="stylesheet">
-
-    <script src="js/vendor/modernizr-2.8.3-respond-1.4.2.min.js"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Olek Danczewski",
+  "url": "https://danchivskyi.github.io/Portfolio/",
+  "image": "https://danchivskyi.github.io/Portfolio/img/olek-danczewski.jpg",
+  "jobTitle": "Security Engineer, konsultant ds. cyberbezpieczeństwa",
+  "worksFor": {"@type": "Organization", "name": "Vireston", "url": "https://vireston.pl/"},
+  "alumniOf": {"@type": "CollegeOrUniversity", "name": "Politechnika Rzeszowska"},
+  "sameAs": ["https://www.linkedin.com/in/danczewski/", "https://github.com/Danchivskyi", "https://vireston.pl/"],
+  "knowsAbout": ["Security Operations", "SIEM", "SOAR", "EDR", "XDR", "Incident Response", "Threat Hunting", "Detection Engineering", "Cloud Security", "Microsoft Azure", "ISO 27001", "NIS2"]
+}
+</script>
 </head>
-
 <body>
+<a class="skip" href="#main">Przejdź do treści</a>
 
-    <div class="sequence">
-
-        <div class="seq-preloader">
-            <svg width="39" height="16" viewBox="0 0 39 16" xmlns="http://www.w3.org/2000/svg"
-                class="seq-preload-indicator">
-                <g fill="#F96D38">
-                    <path class="seq-preload-circle seq-preload-circle-1"
-                        d="M3.999 12.012c2.209 0 3.999-1.791 3.999-3.999s-1.79-3.999-3.999-3.999-3.999 1.791-3.999 3.999 1.79 3.999 3.999 3.999z" />
-                    <path class="seq-preload-circle seq-preload-circle-2"
-                        d="M15.996 13.468c3.018 0 5.465-2.447 5.465-5.466 0-3.018-2.447-5.465-5.465-5.465-3.019 0-5.466 2.447-5.466 5.465 0 3.019 2.447 5.466 5.466 5.466z" />
-                    <path class="seq-preload-circle seq-preload-circle-3"
-                        d="M31.322 15.334c4.049 0 7.332-3.282 7.332-7.332 0-4.049-3.282-7.332-7.332-7.332s-7.332 3.283-7.332 7.332c0 4.05 3.283 7.332 7.332 7.332z" />
-                </g>
-            </svg>
-        </div>
-
-    </div>
-
-
-    <nav>
-        <ul>
-            <li><a href="#1"><i class="fa fa-home"></i> <em>Home</em></a></li>
-            <li><a href="#2"><i class="fa fa-user"></i> <em>O mnie</em></a></li>
-            <li><a href="#3"><i class="fa fa-pencil"></i> <em>Działalność</em></a></li>
-            <li><a href="#4"><i class="fa fa-support"></i> <em>Projekty</em></a></li>
-            <li><a href="#5"><i class="fa fa-image"></i> <em>Umiejętności &amp; Certfikaty</em></a></li>
-            <li><a href="#6"><i class="fa fa-envelope"></i> <em>Kontakt</em></a></li>
-        </ul>
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="Olek Danczewski — strona główna">
+      <span class="logo-mark" aria-hidden="true">OD</span>
+      Olek Danczewski
+    </a>
+    <nav class="navlinks" id="navlinks" aria-label="Główna nawigacja">
+      <a href="#o-mnie">O mnie</a>
+      <a href="#kompetencje">Kompetencje</a>
+      <a href="#projekty">Projekty</a>
+      <a href="#certyfikaty">Certyfikaty</a>
+      <a href="#aktywnosc">Aktywność</a>
+      <a href="#kontakt">Kontakt</a>
     </nav>
+    <a class="nav-cta" href="https://vireston.pl/" target="_blank" rel="noopener">vireston.pl ↗</a>
+    <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="navlinks">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
 
-    <div class="slides">
-        <div class="slide" id="1">
-            <div class="content first-content">
-                <div class="container-fluid">
-                    <div class="col-md-3">
-                        <div class="author-image"><img src="img/author-imagee1.jpeg" alt="Author Image"></div>
-                    </div>
-                    <div class="col-md-9">
-                        <h2>Olek Danczewski</h2>
-                        <p>Cześć, nazywam się Olek Danczewski. Posiadam następujące cechy:</p>
-                        <p>1. Jestem założycielem Vireston i konsultantem ds. cyberbezpieczeństwa</p>
-                        <p>2. Jestem miłośnikiem cyberbezpieczeństwa.</p>
-                        <p>3. Szybko uczę się nowych rzeczy.</p>
-                        <p>Czy potrzebujesz jeszcze jakichś informacji?</p>
-                        <div class="main-btn"><a href="#2">Read More</a></div>
-                        <div class="fb-btn"><a rel="nofollow"
-                            href="https://www.linkedin.com/in/danchivskyi/" target="_blank">linkedIn</a></div>
-                        <div class="fb-btn"><a rel="nofollow"
-                            href="https://github.com/Danchivskyi" target="_blank">GitHub</a></div>    
-                        <div class="fb-btn"><a rel="nofollow"
-                            href="https://studentinfromatyki.github.io/" target="_blank">Blog</a></div>           
-                        <div class="fb-btn"><a rel="nofollow"
-                            href="https://vireston.pl/" target="_blank">Vireston</a></div>                   
-                    </div>
-                </div>
-            </div>
+<main id="main">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="top">
+    <span class="anchor" id="1"></span>
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="status-tag"><span class="dot"></span>Founder @ Vireston · przyjmuję projekty</span>
+          <h1>Olek Danczewski</h1>
+          <p class="role"><strong>Security Engineer</strong> i konsultant ds. cyberbezpieczeństwa</p>
+          <p class="lead">
+            Pomagam organizacjom wykrywać zagrożenia i skutecznie na nie reagować. Zajmuję się
+            SIEM/SOAR, EDR/XDR, bezpieczeństwem środowisk Microsoft Azure i M365 oraz audytami
+            zgodności z ISO/IEC 27001 i NIS2.
+          </p>
+          <div class="btn-row">
+            <a class="btn btn-primary" href="#projekty">Zobacz projekty →</a>
+            <a class="btn btn-ghost" href="#kontakt">Kontakt</a>
+          </div>
+          <div class="socials">
+            <a href="https://www.linkedin.com/in/danczewski/" target="_blank" rel="noopener">LinkedIn ↗</a>
+            <a href="https://github.com/Danchivskyi" target="_blank" rel="noopener">GitHub ↗</a>
+            <a href="https://studentinfromatyki.github.io/" target="_blank" rel="noopener">Blog ↗</a>
+            <a href="https://vireston.pl/" target="_blank" rel="noopener">Vireston ↗</a>
+          </div>
         </div>
 
-        <div class="slide" id="2">
-            <div class="content second-content">
-                <div class="container-fluid">
-                    <div class="col-md-6">
-                        <div class="left-content">
-                            <h2>O mnie</h2>
-                            <p>
-                                Cześć, nazywam się Olek Danczewski i zawodowo zajmuję się cyberbezpieczeństwem, 
-                                ze szczególnym naciskiem na Security Operations, Security Engineering, wdrażanie 
-                                i integrację rozwiązań bezpieczeństwa oraz Incident Response. Jestem założycielem 
-                                <a href="https://vireston.pl/" target="_blank">Vireston</a>, w ramach którego realizuję 
-                                projekty z zakresu cyberbezpieczeństwa, doradztwa, wdrożeń oraz audytów bezpieczeństwa.
-                                
-                                Ukończyłem studia magisterskie na kierunku "Cyberbezpieczeństwo i technologie chmurowe" na
-                                <a href="https://w.prz.edu.pl/" target="_blank">Politechnice Rzeszowskiej</a>, 
-                                studia inżynierskie na kierunku Informatyka oraz studia podyplomowe 
-                                "Cyberbezpieczeństwo i ochrona zasobów informacyjnych". Posiadam również kwalifikacje 
-                                ISO/IEC 27001 Lead Auditor.
-                                
-                                Specjalizuję się w obszarach SIEM, SOAR, EDR/XDR, Detection Engineering, Threat Hunting, 
-                                Vulnerability Management, Cloud Security, Network Security oraz OT/ICS Security.
-                                
-                                Jestem członkiem (ISC)² Poland Chapter oraz ISSA Polska, a także Community Member 
-                                w Microsoft Azure User Group Poland oraz członkiem TrendAI Engineers Community (Poland).
-                            </p>
+        <figure class="profile-card">
+          <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>~/whoami</span></div>
+          <img src="img/olek-danczewski.jpg" alt="Olek Danczewski" width="1200" height="1600">
+          <figcaption class="whoami">
+            <b>role</b>&nbsp;&nbsp;&nbsp;&nbsp;Security Engineer · Founder<br>
+            <b>focus</b>&nbsp;&nbsp;&nbsp;SecOps · IR · Cloud · GRC<br>
+            <b>based</b>&nbsp;&nbsp;&nbsp;Rzeszów, PL · zdalnie
+          </figcaption>
+        </figure>
+      </div>
 
-                            <p>
-                                Lubię spędzać czas aktywnie. Na przykład, jeśli jest ciepło, lubię pojeździć na rowerze, pójść na spacer 
-                                lub pobiegać na zewnątrz. Natomiast, gdy jest pochmurna pogoda, lubię spędzać czas na siłowni lub basenie. 
-                                Interesuję się piłką nożną, którą trenowałem profesjonalnie kilka lat temu. Lubię również podróżować od czasu 
-                                do czasu, a najbardziej cenię sobie wyjazdy w góry, ponieważ podoba mi się tam cisza górska.
-                            </p>
-
-                            <p>
-                                Byłem wolontariuszem w organizacji <a href="https://www.projektor.org.pl/" target="_blank">Projektor</a>, 
-                                która jest programem Polsko-Amerykańskiej Fundacji Wolności. Razem jeździśmy po małych miejscowościach 
-                                i prowadziliśmy zajęcia dla dzieci różnych klas, przede wszystkim praktyczne warsztaty.
-                            </p>
-
-                            <p>
-                                Podczas studiów byłem członkiem koła naukowego <a href="https://saits.prz.edu.pl/" target="_blank">"Something About IT Security PRz"</a>, 
-                                które działa na mojej uczelni. To grupa studentów zainteresowanych bezpieczeństwem systemów i sieci komputerowych, 
-                                testami penetracji, ochroną tożsamości oraz bezpieczeństwem informacji. Prowadziliśmy konferencje oraz konkursy dla szkół 
-                                oraz rozwijamy swoje umiejętności, rozwiązując zadania CTF (web exploitation, forensics, cryptography, reverse engineering, 
-                                binary exploitation (pwn), programming, miscellaneous).
-                            </p>
-
-                            <p>
-                                W wolnym czasie lubię rozwijać swoje umiejętności, tworząc własne projekty, pisząc artykuły i książki, oraz czytając różne książki. 
-                                Jestem osobą ambitną, zaangażowaną oraz zawsze gotową do podejmowania nowych wyzwań oraz rozwijania swoich kompetencji. 
-                                Jestem również odpowiedzialny oraz potrafię rozwiązywać problemy, a moje myślenie jest analityczne.
-                            </p>
-                            <div class="main-btn"><a href="#3">Read More</a></div>
-                        </div>
-                    </div>
-                    <div class="col-md-6">
-                        <div class="right-image">
-                            <img src="img/about_imagee.jpg" alt="">
-                        </div>
-                        <div class="right-image">
-                            <img src="img/about_imageee.jpg" alt="">
-                        </div>
-                        <!--
-                        <div class="right-image">
-                            <img src="img/about_imageeee.jpg" alt="">
-                        </div>
-                        -->
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <div class="slide" id="3">
-            <div class="content third-content">
-                <div class="container-fluid">
-                    <h2>Poza studiami i nauką, mam także życie prywatne, w którym też dzieją się ciekawe rzeczy. Więc chciałbym podzielić się z wami tymi chwilami.</h2>
-                    <div class="col-md-12">
-                        <div class="row">
-                            <div class="first-section">
-                                <div class="container-fluid">
-                                    <div class="row">
-                                        <div class="col-md-6">
-                                            <div class="left-content">
-                                                <h2>Wolontariusz</h2>
-                                                <p>"PROJEKTOR" jest programem Polsko-Amerykańskiej Fundacji Wolności, realizowanym przez Fundację Edukacyjną Przedsiębiorczości. 
-                                                    Jest to inicjatywa, która łączy aktywnych studentów, otwartych i zaangażowanych nauczycieli oraz ekspertów w dziedzinie 
-                                                    innowacyjnej edukacji. Celem programu jest dotarcie z autorskimi zajęciami rozwojowymi dla dzieci do najmniejszych zakątków 
-                                                    Polski.</p>
-
-                                                <a href="pages/Projektor/index.html" target="_blank"><i class="fa fa-search fa-2x"> Link do zdjęć </i></a>
-                                            </div>
-                                        </div>
-                                        <div class="col-md-6">
-                                            <div class="right-image">
-                                                <img src="pages/Projektor/img/13.JPG" alt="first service">
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-
-
-                            <div class="second-section">
-                                <div class="container-fluid">
-                                    <div class="row">
-                                        <div class="col-md-6">
-                                            <div class="left-image">
-                                                <img src="pages/1.jpg" alt="second service">
-                                            </div>
-                                        </div>
-                                        <div class="col-md-6">
-                                            <div class="right-content">
-                                                <h2>Wolontariusz</h2>
-                                                <p>Jako wolontariusz, miałem przyjemność pracować z Centrum Pomocy Ukrainie Polskiego Czerwonego Krzyża oraz z Politechniką Rzeszowską.</p>
-                                                <div class="main-btn"><a href="pages/1.jpg" data-lightbox="image-1" data-title="Caption"><i class="fa fa-search"> Zoom </i></a></div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-
-                            </br>
-
-                            <div class="third-section">
-                                <div class="container-fluid">
-                                    <div class="row">
-                                        <div class="col-md-6">
-                                            <div class="left-content">
-                                                <h2>Wolontariusz na ERC</h2>
-                                                <p>Byłem wolontariuszem na European Rover Challenge (ERC) - największym w Europie międzynarodowym wydarzeniu kosmicznym, 
-                                                    łączącym zawody łazików marsjańskich z pokazami naukowo-technologicznymi.</p>
-                                                <div class="main-btn"><a href="pages/20.jpg" data-lightbox="image-1" data-title="Caption"><i class="fa fa-search"> Zoom </i></a></div>
-                                            </div>
-                                        </div>
-                                        <div class="col-md-6">
-                                            <div class="right-image">
-                                                <img src="pages/20.jpg" alt="third service">
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-
-                            </br>
-
-                            <div class="second-section">
-                                <div class="container-fluid">
-                                    <div class="row">
-                                        <div class="col-md-6">
-                                            <div class="left-image">
-                                                <img src="pages/Podróży/img/1.jpg" alt="fourth service">
-                                            </div>
-                                        </div>
-                                        <div class="col-md-6">
-                                            <div class="right-content">
-                                                <h2>Aktywne spędzanie czasu</h2>
-                                                <p>Podróże to moja pasja, która pozwala mi odkrywać nowe miejsca i doświadczać niesamowitych przygód. 
-                                                    Uwielbiam wspinanie się na szczyty gór, oddychać świeżym powietrzem i podziwiać malownicze krajobrazy. 
-                                                    Lubię też zwiedzać piękne miasta i cieszyć się ich architekturą oraz kulturą. Nie ma nic piękniejszego niż 
-                                                    odkrywanie świata i poznawanie jego różnorodności.</p>
-                                                <a href="pages/Podróży/index.html" target="_blank"><i class="fa fa-search fa-2x"> Link do zjęć </i></a>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-
-                    
-
-                            </br>
-
-                            <div class="third-section">
-                                <div class="container-fluid">
-                                    <div class="row">
-                                        <div class="col-md-6">
-                                            <div class="left-content">
-                                                <h2>Koło naukowe "Something About IT Security"</h2>
-                                                <p>Jesteśmy grupą studentów zainteresowanych bezpieczeństwem systemów i sieci komputerowych, testami penetracyjnymi, 
-                                                    ochroną tożsamości oraz bezpieczeństwem informacji. Corocznie w siedzibie Politechniki prowadzimy konferencję, 
-                                                    na którą zapraszamy prelegentów ze świata bezpieczeństwa IT.</p>
-                                                <div class="main-btn"><a href="pages/koło.jpg" data-lightbox="image-1" data-title="Caption"><i class="fa fa-search"> Zoom </i></a></div>
-                                            </div>
-                                        </div>
-                                        <div class="col-md-6">
-                                            <div class="right-image">
-                                                <img src="pages/koło.jpg" alt="third service">
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-
-
-                            <div class="second-section">
-                                <div class="container-fluid">
-                                    <div class="row">
-                                        <div class="col-md-6">
-                                            <div class="left-image">
-                                                <img src="pages/Sport/sport/4.jpg" alt="fourth service">
-                                            </div>
-                                        </div>
-                                        <div class="col-md-6">
-                                            <div class="right-content">
-                                                <h2>Piłka nożna</h2>
-                                                <p>Piłka nożna to dla mnie pasja, która towarzyszy mi od dzieciństwa. Kiedyś miałem okazję grać nawet w drużynie zawodowej, 
-                                                    ale teraz bardziej cieszę się z oglądania meczów i śledzenia wyników moich ulubionych drużyn. Dla mnie to nie tylko 
-                                                    emocjonujące widowisko, ale również źródło wiedzy o strategii, taktyce oraz psychologii sportowej. Uważam, że piłka nożna
-                                                    to nie tylko gra, ale także sposób na życie i rozwijanie się w różnych aspektach.</p>
-                                                <a href="pages/Sport/index.html" target="_blank"><i class="fa fa-search fa-2x"> Link do zjęć </i></a>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-
-                            </br>
-
-                            <div class="third-section">
-                                <div class="container-fluid">
-                                    <div class="row">
-                                        <div class="col-md-6">
-                                            <div class="left-content">
-                                                <h2>Treningi z boksu</h2>
-                                                <p>W ostatnim czasie odkryłem dla siebie nową pasję - boks. Od pół roku regularnie uczęszczam na treningi, podczas których rozwijam swoją 
-                                                    kondycję fizyczną oraz zdobywam nowe umiejętności. Chodzenie na zajęcia pozwala mi również oderwać się od codzienności i skupić na wyzwaniach, 
-                                                    jakie stawia przed mną ten wymagający sport.</p>
-                                                <div class="main-btn"><a href="pages/boks.jpg" data-lightbox="image-1" data-title="Caption"><i class="fa fa-search"> Zoom </i></a></div>
-                                            </div>
-                                        </div>
-                                        <div class="col-md-6">
-                                            <div class="right-image">
-                                                <img src="pages/boks.jpg" alt="third service">
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-
-                            </br>
-
-
-                            <div class="second-section">
-                                <div class="container-fluid">
-                                    <div class="row">
-                                        <div class="col-md-6">
-                                            <div class="left-image">
-                                                <img src="pages/bieg-1.jpg" alt="fourth service">
-                                            </div>
-                                        </div>
-                                        <div class="col-md-6">
-                                            <div class="right-content">
-                                                <h2>Bieg o puchar Rektora 2022</h2>
-                                                <p>Bieg o puchar Rektora to coroczne wydarzenie, które gromadzi studentów i pracowników naszej uczelni. To nie tylko okazja do rywalizacji 
-                                                    i pokazania swoich sportowych umiejętności, ale także do integracji i wspólnej zabawy. Każdy, niezależnie od poziomu zaawansowania, 
-                                                    może wziąć udział w biegu i przeżyć niesamowite emocje. Dla mnie to nie tylko sportowe wyzwanie, ale również okazja do spotkania nowych 
-                                                    ludzi i przeżycia niezapomnianych chwil.</p>
-                                                <div class="main-btn"><a href="pages/bieg-1.jpg" data-lightbox="image-1" data-title="Caption"><i class="fa fa-search"> Zoom </i></a></div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-
-                            </br>
-
-
-                            <div class="third-section">
-                                <div class="container-fluid">
-                                    <div class="row">
-                                        <div class="col-md-6">
-                                            <div class="left-content">
-                                                <h2>Bieg o puchar Rektora 2022</h2>
-                                                <p>Bieg o puchar Rektora to coroczne wydarzenie, które gromadzi studentów i pracowników naszej uczelni. To nie tylko okazja do rywalizacji 
-                                                    i pokazania swoich sportowych umiejętności, ale także do integracji i wspólnej zabawy. Każdy, niezależnie od poziomu zaawansowania, 
-                                                    może wziąć udział w biegu i przeżyć niesamowite emocje. Dla mnie to nie tylko sportowe wyzwanie, ale również okazja do spotkania nowych 
-                                                    ludzi i przeżycia niezapomnianych chwil.</p>
-                                                <div class="main-btn"><a href="pages/bieg-2.jpg" data-lightbox="image-1" data-title="Caption"><i class="fa fa-search"> Zoom </i></a></div>
-                                            </div>
-                                        </div>
-                                        <div class="col-md-6">
-                                            <div class="right-image">
-                                                <img src="pages/bieg-2.jpg" alt="third service">
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-
-
-                            <div class="second-section">
-                                <div class="container-fluid">
-                                    <div class="row">
-                                        <div class="col-md-6">
-                                            <div class="left-image">
-                                                <img src="pages/Bieg - 2023 - 1.jpg" alt="fourth service">
-                                            </div>
-                                        </div>
-                                        <div class="col-md-6">
-                                            <div class="right-content">
-                                                <h2>Bieg o puchar Rektora 2023</h2>
-                                                <p>Bieg o puchar Rektora to coroczne wydarzenie, które gromadzi studentów i pracowników naszej uczelni. To nie tylko okazja do rywalizacji 
-                                                    i pokazania swoich sportowych umiejętności, ale także do integracji i wspólnej zabawy. Każdy, niezależnie od poziomu zaawansowania, 
-                                                    może wziąć udział w biegu i przeżyć niesamowite emocje. Dla mnie to nie tylko sportowe wyzwanie, ale również okazja do spotkania nowych 
-                                                    ludzi i przeżycia niezapomnianych chwil.</p>
-                                                <div class="main-btn"><a href="pages/Bieg - 2023 - 1.jpg" data-lightbox="image-1" data-title="Caption"><i class="fa fa-search"> Zoom </i></a></div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-
-                        </br>
-
-                            <div class="third-section">
-                                <div class="container-fluid">
-                                    <div class="row">
-                                        <div class="col-md-6">
-                                            <div class="left-content">
-                                                <h2>Bieg o puchar Rektora 2023</h2>
-                                                <p>Bieg o puchar Rektora to coroczne wydarzenie, które gromadzi studentów i pracowników naszej uczelni. To nie tylko okazja do rywalizacji 
-                                                    i pokazania swoich sportowych umiejętności, ale także do integracji i wspólnej zabawy. Każdy, niezależnie od poziomu zaawansowania, 
-                                                    może wziąć udział w biegu i przeżyć niesamowite emocje. Dla mnie to nie tylko sportowe wyzwanie, ale również okazja do spotkania nowych 
-                                                    ludzi i przeżycia niezapomnianych chwil.</p>
-                                                <div class="main-btn"><a href="pages/Bieg - 2023 - 2.jpg" data-lightbox="image-1" data-title="Caption"><i class="fa fa-search"> Zoom </i></a></div>
-                                            </div>
-                                        </div>
-                                        <div class="col-md-6">
-                                            <div class="right-image">
-                                                <img src="pages/Bieg - 2023 - 2.jpg" alt="third service">
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-
-
-
-                        </br>
-
-                            <div class="second-section">
-                                <div class="container-fluid">
-                                    <div class="row">
-                                        <div class="col-md-6">
-                                            <div class="left-image">
-                                                <img src="pages/Rozwoj/img/1.jpg" alt="fourth service">
-                                            </div>
-                                        </div>
-                                        <div class="col-md-6">
-                                            <div class="right-content">
-                                                <h2>Rozwój zawodowy</h2>
-                                                    <p>Rozwój zawodowy w obszarze cyberbezpieczeństwa jest dla mnie istotnym elementem codziennej pracy i nauki. 
-                                                    Regularnie uczestniczę w konferencjach branżowych, szkoleniach oraz wydarzeniach edukacyjnych, które pozwalają mi 
-                                                    poszerzać wiedzę, zdobywać nowe kompetencje i być na bieżąco z aktualnymi zagrożeniami oraz trendami w bezpieczeństwie IT. 
-                                                    Udział w tego typu inicjatywach daje mi również możliwość wymiany doświadczeń z innymi specjalistami oraz ciągłego 
-                                                    doskonalenia umiejętności praktycznych.</p>
-                                                <a href="pages/Rozwoj/index.html" target="_blank"><i class="fa fa-search fa-2x"> Link do zjęć </i></a>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-
-                            </br>
-                            
-                            <div class="third-section">
-                                <div class="container-fluid">
-                                    <div class="row">
-                                        <div class="col-md-6">
-                                            <div class="left-content">
-                                                <h2>Bieganie długodystansowe</h2>
-                                                <p>Bieganie długodystansowe to jedna z moich głównych form aktywności fizycznej. 
-                                                    Regularne treningi i udział w zawodach uczą mnie systematyczności, wytrwałości oraz konsekwencji w realizacji celów. 
-                                                    Aktualnie przygotowuję się do półmaratonu, a w kolejnym roku planuję start w maratonie.</p>
-                                                <a href="pages/Biegi/index.html" target="_blank"><i class="fa fa-search fa-2x"> Link do zjęć </i></a>
-                                                </div>
-                                        </div>
-                                        <div class="col-md-6">
-                                            <div class="right-image">
-                                                <img src="pages/Biegi/img/6.jpg" alt="third service">
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-
-
-                        </div>
-                    </div>
-                </div>
-                <div class="main-btn"><a href="#4">Read More</a></div>
-            </div>
-        </div>
-
-    <div class="slide" id="4">
-        <div class="content fourth-content">
-            <div class="container-fluid">
-                <div class="row">
-
-                    <div class="col-md-4 col-sm-6">
-                        <div class="item">
-                            <div class="thumb">
-                                <a href="https://github.com/Danchivskyi/Science-Articles" target="_blank">
-                                    <div class="hover-effect">
-                                        <div class="hover-content">
-                                            <h2>Science-Articles</h2>
-                                            <p>Przechowuję tutaj swoje artykuły naukowe napisane na temat bezpieczeństwa.</p>
-                                        </div>
-                                    </div>
-                                </a>
-                                <div class="image">
-                                    <img src="img/first_big_item.jpg">
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="col-md-4 col-sm-6">
-                        <div class="item">
-                            <div class="thumb">
-                                <a href="https://github.com/Danchivskyi/SK_BSK_CS_book" target="_blank">
-                                    <div class="hover-effect">
-                                        <div class="hover-content">
-                                            <h2>Sieci komputerowe i bezpieczeństwo w pigułce</h2>
-                                            <p>Zagadnienia związane z sieciami komputerowymi oraz bezpieczeństwem w internecie znajdują się tutaj.</p>
-                                        </div>
-                                    </div>
-                                </a>
-                                <div class="image">
-                                    <img src="img/second_big_item.jpg">
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="col-md-4 col-sm-6">
-                        <div class="item">
-                            <div class="thumb">
-                                <a href="https://github.com/Danchivskyi/Cybersecurity-tasks" target="_blank">
-                                    <div class="hover-effect">
-                                        <div class="hover-content">
-                                            <h2>Cybersecurity-tasks</h2>
-                                            <p>Repozytorium zawiera zestaw zadań dotyczących bezpieczeństwa cybernetycznego.</p>
-                                        </div>
-                                    </div>
-                                </a>
-                                <div class="image">
-                                    <img src="img/third_big_item.jpg">
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    
-
-                    <div class="col-md-4 col-sm-6">
-                        <div class="item">
-                            <div class="thumb">
-                                <a href="https://github.com/Danchivskyi/Frontend-Technologies" target="_blank">
-                                    <div class="hover-effect">
-                                        <div class="hover-content">
-                                            <h2>Frontend-Technologies</h2>
-                                            <p>Wykorzystałem frontendowe języki programowania, takie jak HTML, CSS, JS i PHP.</p>
-                                        </div>
-                                    </div>
-                                </a>
-                                <div class="image">
-                                    <img src="img/fourth_big_item.jpg">
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="col-md-4 col-sm-6">
-                        <div class="item">
-                            <div class="thumb">
-                                <a href="https://github.com/Danchivskyi/StudentInfromatyki.github.io" target="_blank">
-                                    <div class="hover-effect">
-                                        <div class="hover-content">
-                                            <h2>Projekt inżynierski</h2>
-                                            <p>Jest to mój projekt inżynierski.</p>
-                                        </div>
-                                    </div>
-                                </a>
-                                <div class="image">
-                                    <img src="img/ninth_big_item.jpg">
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-
-                    <div class="col-md-4 col-sm-6">
-                        <div class="item">
-                            <div class="thumb">
-                                <a href="https://github.com/Danchivskyi/Master-s-Dissertation" target="_blank">
-                                    <div class="hover-effect">
-                                        <div class="hover-content">
-                                            <h2>Praca magisterska</h2>
-                                            <p>Jest to moja praca magistetrska.</p>
-                                        </div>
-                                    </div>
-                                </a>
-                                <div class="image">
-                                    <img src="img/fifth_big_item.jpg">
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    
-
-
-                    <div class="col-md-4 col-sm-6">
-                        <div class="item">
-                            <div class="thumb">
-                                <a href="https://github.com/Danchivskyi/app" target="_blank">
-                                    <div class="hover-effect">
-                                        <div class="hover-content">
-                                            <h2>Aplikacja internetowa</h2>
-                                            <p>Strona internetowa została stworzona z użyciem języków frontendowych, takich jak HTML, CSS, JS i PHP.</p>
-                                        </div>
-                                    </div>
-                                </a>
-                                <div class="image">
-                                    <img src="img/sixth_big_item.jpg">
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="col-md-4 col-sm-6">
-                        <div class="item">
-                            <div class="thumb">
-                                <a href="https://github.com/Danchivskyi/Grafika_komputerowa" target="_blank">
-                                    <div class="hover-effect">
-                                        <div class="hover-content">
-                                            <h2>Grafika komputerowa</h2>
-                                            <p>Projekt został zrealizowany w języku C++.</p>
-                                        </div>
-                                    </div>
-                                </a>
-                                <div class="image">
-                                    <img src="img/seventh_big_item.jpg">
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <div class="col-md-4 col-sm-6">
-                        <div class="item">
-                            <div class="thumb">
-                                <a href="https://github.com/Danchivskyi/Pong" target="_blank">
-                                    <div class="hover-effect">
-                                        <div class="hover-content">
-                                            <h2>Gra Pong</h2>
-                                            <p>Repozytorium zawiera projekt gry "Pong" napisany w języku Python.</p>
-                                        </div>
-                                    </div>
-                                </a>
-                                <div class="image">
-                                    <img src="img/eight_big_item.jpg">
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="col-md-4 col-sm-6">
-                        <div class="item">
-                            <div class="thumb">
-                                <a href="https://github.com/Danchivskyi/Calculator" target="_blank">
-                                    <div class="hover-effect">
-                                        <div class="hover-content">
-                                            <h2>Calculator</h2>
-                                            <p>Jest to prosty kalkulator napisany w języku Java.</p>
-                                        </div>
-                                    </div>
-                                </a>
-                                <div class="image">
-                                    <img src="img/first_big_item.jpg">
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="col-md-4 col-sm-6">
-                        <div class="item">
-                            <div class="thumb">
-                                <a href="https://github.com/Danchivskyi/CV" target="_blank">
-                                    <div class="hover-effect">
-                                        <div class="hover-content">
-                                            <h2>CV</h2>
-                                            <p>Jest to moje CV napisane w celu ułatwienia przedstawienia się pracodawcy.</p>
-                                        </div>
-                                    </div>
-                                </a>
-                                <div class="image">
-                                    <img src="img/second_big_item.jpg">
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-
-                    <div class="col-md-4 col-sm-6">
-                        <div class="item">
-                            <div class="thumb">
-                                <a href="https://github.com/Danchivskyi/Portfolio" target="_blank">
-                                    <div class="hover-effect">
-                                        <div class="hover-content">
-                                            <h2>Portfolio</h2>
-                                            <p>Repozytorium zawiera kod źródłowy strony internetowej, która służy jako własne portfolio.</p>
-                                        </div>
-                                    </div>
-                                </a>
-                                <div class="image">
-                                    <img src="img/third_big_item.jpg">
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-
-
-                    <div class="col-md-4 col-sm-6">
-                        <div class="item">
-                            <div class="thumb">
-                                <a href="https://github.com/Danchivskyi/Rest" target="_blank">
-                                    <div class="hover-effect">
-                                        <div class="hover-content">
-                                            <h2>Rest</h2>
-                                            <p>Repozytorium zawiera kod źródłowy aplikacji webowej wraz z audytem informatycznym.</p>
-                                        </div>
-                                    </div>
-                                </a>
-                                <div class="image">
-                                    <img src="img/fourth_big_item.jpg">
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                   
-                    <div class="col-md-4 col-sm-6">
-                        <div class="item">
-                            <div class="thumb">
-                                <a href="https://github.com/Danchivskyi/university_projects" target="_blank">
-                                    <div class="hover-effect">
-                                        <div class="hover-content">
-                                            <h2>University Projects</h2>
-                                            <p>Repozytorium zawiera projekty realizowane podczas studiów.</p>
-                                        </div>
-                                    </div>
-                                </a>
-                                <div class="image">
-                                    <img src="img/fifth_big_item.jpg">
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-
-                    <div class="col-md-4 col-sm-6">
-                        <div class="item">
-                            <div class="thumb">
-                                <a href="https://github.com/Danchivskyi/Cyber-Security-Threat_book" target="_blank">
-                                    <div class="hover-effect">
-                                        <div class="hover-content">
-                                            <h2>Cyber-Security-Threat_book</h2>
-                                            <p>Repozytorium zawiera materiały dotyczące mojej książki o zagrożeniach związanych z cyberbezpieczeństwem, która jest w trakcie.</p>
-                                        </div>
-                                    </div>
-                                </a>
-                                <div class="image">
-                                    <img src="img/sixth_big_item.jpg">
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-
-                </div>
-            </div>
-        </div>
+      <div class="stats">
+        <div class="stat"><strong>SC-100</strong><span>Microsoft Cybersecurity Architect Expert</span></div>
+        <div class="stat"><strong>ISO 27001 LA</strong><span>Lead Auditor ISO/IEC 27001:2023</span></div>
+        <div class="stat"><strong>28 certyfikatów</strong><span>Microsoft, CompTIA, CRTA, Fortinet, Trend</span></div>
+        <div class="stat"><strong>mgr inż.</strong><span>Cyberbezpieczeństwo i technologie chmurowe</span></div>
+      </div>
     </div>
+  </section>
 
-
-    <div class="slide" id="5">
-        <div class="content first-content">
-            <div class="container-fluid">
-                <h2>W czym jestem dobry?</h2>
-                <p>
-                    W tej sekcji opisuję moje główne umiejętności i mocne strony, które nabyłem w trakcie swojej edukacji. 
-                    Posiadam doświadczenie w różnych dziedzinach, a moje umiejętności pozwalają mi na efektywne wykonywanie zadań. 
-                    Przedstawiam kilka moich głównych umiejętności:
-                </p>
-                <div class="row">
-                    <div class="col-md-6">
-                      <div class="service-item">
-                        <div class="first-service-icon service-icon"></div>
-                        <h4>Frontend Languages</h4>
-                        <p>
-                          Doświadczenie w tych językach nabyłem w robieniu różnych projektów. Zaczynałem od podstaw HTML, a skończyłem zaawansowanymi 
-                          rzeczami, takich jak Sass, TypeScript. Posiadam kilka własnych projektów w tym obszarze, więc uważam, że niby coś umiem. 
-                        </p>
-                      </div>
-                    </div>
-                    <div class="col-md-6">
-                      <div class="service-item">
-                        <div class="second-service-icon service-icon"></div>
-                        <h4>Linux</h4>
-                        <p>
-                            Korzystam z Linuxa od dwóch lat. Jasne, że zacząłem od podstaw, jak wszyscy. Ale z czasem polubiłem ten system operacyjny, 
-                            więc za każdym razem próbowałem czerpać wiedzę coraz głębiej. Na dzień dzisiejszy posiadam solidną wiedzę na temat użytkowania 
-                            i administrowania. 
-                        </p>
-                      </div>
-                    </div>
-                    <div class="col-md-6">
-                      <div class="service-item">
-                        <div class="third-service-icon service-icon"></div>
-                        <h4>Python</h4>
-                        <p>
-                            Posiadam wiedzę trochę większą niż podstawowa w zakresie programowania w języku Python. Posiadam własne oraz uczelniane 
-                            projekty w tym obszarze. Próbowałem programować zarówno od strony proceduralnej, jak i obiektowej.
-                        </p>
-                      </div>
-                    </div>
-                    <div class="col-md-6">
-                      <div class="service-item">
-                        <div class="fourth-service-icon service-icon"></div>
-                        <h4>Cyberbezpieczeństwo</h4>
-                        <p>
-                            Jestem pasjonatem cyberbezpieczeństwa o nieustannie rosnącej pasji do ochrony wirtualnych przestrzeni. 
-                            Moja droga w świecie technologii rozpoczęła się fascynacją zagadnieniami związanymi z bezpieczeństwem cyfrowym, 
-                            której oddałem się całym sercem.
-                        </p>
-                      </div>
-                    </div>
-                  </div>
-
-
-
-                  <div class="techs-skills-block">
-                    <h2 class="header-secondary">Pozostałe skills, w których jestem dobry:</h2>
-                    <ul class="list-secondary">
-                    <li><span class="list-secondary-item">Vulnerability Assessment & Management</span></li>
-                    <li><span class="list-secondary-item">Fortinet FortiGate / FortiAnalyzer</span></li>
-                    <li><span class="list-secondary-item">Endpoint Detection & Response</span></li>
-                    <li><span class="list-secondary-item">Microsoft 365 Defender / XDR</span></li>
-                    <li><span class="list-secondary-item">SOAR Playbook Automation</span></li>
-                    <li><span class="list-secondary-item">MITRE ATT&CK Framework</span></li>
-                    <li><span class="list-secondary-item">Trend Micro Vision One</span></li>
-                    <li><span class="list-secondary-item">Incident Response</span></li>
-                    <li><span class="list-secondary-item">Microsoft Sentinel</span></li>
-                    <li><span class="list-secondary-item">AlienVault OSSIM</span></li>
-                    <li><span class="list-secondary-item">Network Security</span></li>
-                    <li><span class="list-secondary-item">Microsoft Azure</span></li>
-                    <li><span class="list-secondary-item">Packet Analysis</span></li>
-                    <li><span class="list-secondary-item">Threat Hunting</span></li>       
-                    <li><span class="list-secondary-item">Exabeam SIEM</span></li> 
-                    <li><span class="list-secondary-item">PowerShell</span></li>   
-                    <li><span class="list-secondary-item">Kali Linux</span></li>       
-                    <li><span class="list-secondary-item">OpenVAS</span></li>       
-                    <li><span class="list-secondary-item">Hyper-V</span></li>       
-                    <li><span class="list-secondary-item">VMware</span></li>       
-                    <li><span class="list-secondary-item">IDS/IPS</span></li>  
-                    <li><span class="list-secondary-item">Python</span></li>       
-                    <li><span class="list-secondary-item">Splunk</span></li>       
-                    <li><span class="list-secondary-item">Bash</span></li>       
-                    <li><span class="list-secondary-item">Git</span></li>  
-                    </ul>
-                </div>
-
-            <div class="techs-skills-block">
-                <h2 class="header-secondary">Security Frameworks & Governance</h2>
-                <ul class="list-secondary">
-                    <li><span class="list-secondary-item">ISO/IEC 27001 – Lead Auditor</span></li>
-                    <li><span class="list-secondary-item">NIST Cybersecurity Framework</span></li>
-                    <li><span class="list-secondary-item">CIS Controls</span></li>
-                    <li><span class="list-secondary-item">NIS2 Directive</span></li>  
-                    <li><span class="list-secondary-item">GDPR</span></li>     
-                </ul>
-            </div>
-
-                <div class="techs-skills-block">
-                    <h2 class="header-secondary">Także posiadam soft skills:</h2>
-                    <ul class="list-secondary">
-                        <li><span class="list-secondary-item">Rozwiązywanie problemów</span></li>
-                        <li><span class="list-secondary-item">Zarządzanie projektami</span></li>
-                        <li><span class="list-secondary-item">Współpraca zespołowa</span></li>
-                        <li><span class="list-secondary-item">Podejmowanie decyzji</span></li>
-                        <li><span class="list-secondary-item">Myślenie analityczne</span></li>
-                        <li><span class="list-secondary-item">Komunikatywność</span></li>
-                        <li><span class="list-secondary-item">Odpowiedzialność</span></li>
-                        <li><span class="list-secondary-item">Przywództwo</span></li>
-                        <li><span class="list-secondary-item">Kreatywność</span></li>
-                        <li><span class="list-secondary-item">Rzetelność</span></li>
-                        <li><span class="list-secondary-item">Mentoring</span></li>
-                    </ul>
-                </div>
-            </br>
-
-                <div class="techs-skills-block">
-                    <h2 class="header-secondary">Certyfikaty</h2>
-                    <ul class="list-secondary">
-                        <li><a href="pdf/Olek_Danczewski_NSE1_Cybersecurity_and_Cloud_Fundamentals_1.0.pdf" target="_blank">NSE1_Cybersecurity_and_Cloud_Fundamentals_1.0</a></li>    
-                        <li><a href="pdf/Olek_Danczewski_NSE2_Introduction_to_Next_Generation_Firewall_1.0.pdf" target="_blank">NSE2_Introduction_to_Next_Generation_Firewall_1.0</a></li>    
-                        <li><a href="pdf/Olek_Danczewski_NSE3_FortiGate_7.6_Operator.pdf" target="_blank">NSE3_FortiGate_7.6_Operator</a></li> 
-                        <li><a href="pdf/ISO27001.pdf" target="_blank">ISO/IEC 27001:2023 Lead Auditor (PN-EN)</a></li>
-                        <li><a href="pdf/Information Security Administartion Associate.pdf" target="_blank">Microsoft Certified: Information Security Administartion Associate</a></li>
-                        <li><a href="pdf/TryHackMe_Cybersecurity_Career_Path.pdf" target="_blank">TryHackMe Cybersecurity Career Path</a></li>
-                        <li><a href="pdf/Microsoft Certified Azure AI Engineer Associate.pdf" target="_blank">Microsoft Certified: Azure AI Engineer Associate</a></li>
-                        <li><a href="pdf/CRTA-Oleh-Danchivskyi.pdf" target="_blank">Certified Red Team Analyst</a></li>
-                        <li><a href="pdf/Designing Microsoft Azure Infrastructure.pdf" target="_blank">Microsoft Certified: Designing Microsoft Azure Infrastructure</a></li>
-                        <li><a href="pdf/Microsoft 365 Certified Administrator Expert.pdf" target="_blank">Microsoft 365 Certified: Administrator Expert</a></li>
-                        <li><a href="pdf/CompTIA Security+ (SY0-701).pdf" target="_blank">CompTIA Security+ (SY0-701)</a></li>
-                        <li><a href="pdf/Microsoft Certified-SC-100.pdf" target="_blank">Microsoft Certified: Cybersecurity Architect Expert</a></li>
-                        <li><a href="pdf/Microsoft Certified - SC-400.pdf" target="_blank">Microsoft Certified: Information Protection and Compliance Administrator Associate</a></li>
-                        <li><a href="pdf/Microsoft Certified - SC-300.pdf" target="_blank">Microsoft Certified: Identity and Access Administrator Associate</a></li>
-                        <li><a href="pdf/Certyfikat SC-200.pdf" target="_blank">Microsoft Certified: Security Operations Analyst Associate</a></li>
-                        <li><a href="pdf/Certyfikat AZ-500.pdf" target="_blank">Microsoft Certified: Azure Security Engineer Associate</a></li>
-                        <li><a href="pdf/Microsoft Certified - SC-900.pdf" target="_blank">Microsoft Certified: Security, Compliance, and Identity Fundamentals</a></li>
-                        <li><a href="pdf/Cerificate AI-900.pdf" target="_blank">Microsoft Certified: Azure AI Fundamentals</a></li>
-                        <li><a href="pdf/Certyfikat MS-900.pdf" target="_blank">Microsoft 365 Certified: Fundamentals<a></li>
-                        <li><a href="pdf/Trend Vision One™ Cloud Security Advanced.pdf" target="_blank">TrendAI Vision One™ Cloud Security Practitioner</a></li>
-                        <li><a href="pdf/TrendAI Vision One Security Operations Practitioner.pdf" target="_blank">TrendAI Vision One™ Security Operations Practitioner<a></li>
-                        <li><a href="pdf/TrendAI Visione One Network Security Practitioner.pdf" target="_blank">TrendAI Vision One™ Network Security Practitioner</a></li>
-                        <li><a href="pdf/TrendAI Vision One™ Endpoint Security Practitioner.pdf" target="_blank">TrendAI Vision One™ Endpoint Security Practitioner</a></li>     
-                        <li><a href="pdf/TrendAI Vision One™ Cyber Risk Exposure Management Practitioner.pdf" target="_blank">TrendAI Vision One™ Cyber Risk Exposure Management Practitioner</a></li>     
-                        <li><a href="pdf/TrendAI Vision One™ Platform Practitioner.pdf" target="_blank">TrendAI Vision One™ Platform Practitioner</a></li>     
-                        <li><a href="pdf/Practical Help Desk.png" target="_blank">Practical Help Desk</a></li>
-                        <li><a href="pdf/Ethical_hacking.pdf" target="_blank">Ethical hacking i bezpieczeństwo sieci dla początkujących</a></li>
-                        <li><a href="pdf/CompTIA CySA CS0002 Cert Prep 3 Identity and Access Management.pdf" target="_blank">CompTIA CySA CS0002 Identity and Access Management</a></li>
-                        <li><a href="pdf/CompTIA CySA CS0002 Cert Prep 4 Software and Systems Security.pdf" target="_blank">CompTIA CySA CS0002 Software and Systems Security</a></li>
-                        <li><a href="pdf/CompTIA CySA CS0002 Cert Prep 7 Compliance and Assessment.pdf" target="_blank">CompTIA CySA CS0002 Compliance and Assessment</a></li>
-                        <li><a href="pdf/CompTIA CySA CS0002 Cert Prep 6 Incident Response.pdf" target="_blank">CompTIA CySA CS0002 Incident Response</a></li>
-                        <li><a href="pdf/CompTIA CySA CS0002.pdf" target="_blank">CompTIA CySA CS0002 Threat Management</a></li>
-                        <li><a href="pdf/Certyfikat_IAT.pdf" target="_blank">Cyber Training Module: Managers/Employees</a></li>                     
-                        <li><a href="pdf/Palo Alto Network Academy.pdf" target="_blank">Palo Alto Networks Cybersecurity Academy</a></li>
-                        <li><a href="pdf/Penetration Testing Advanced Web Testing.pdf" target="_blank">Penetration Testing Advanced Web Testing</a></li>
-                        <li><a href="pdf/Azure for DevOps Continuous Integration.pdf" target="_blank">Azure for DevOps Continuous Integration</a></li>
-                        <li><a href="pdf/Fundamenty sieciowe Podstawy sieci.pdf" target="_blank">Fundamenty sieciowe Podstawy sieci</a></li>
-                        <li><a href="pdf/OlehDanchivskyi-Introduction to -certificate.pdf" target="_blank">Introduction to Cisco Packet Tracer</a></li>
-                        <li><a href="pdf/Web Security SameOrigin Policies.pdf" target="_blank">Web Security SameOrigin Policies</a></li>
-                        <li><a href="pdf/ASSETS+ certificate achivement_5_signed.pdf" target="_blank">ASSETS+ Cybersecurity Basics</a></li>
-                        <li><a href="pdf/Cyber Secure Coder CSC110.pdf" target="_blank">Cyber Secure Coder CSC110</a></li>
-                        <li><a href="pdf/GitHub Advanced Security.pdf" target="_blank">GitHub Advanced Security</a></li>
-                        <li><a href="pdf/Certyfikat 125WZWXVIIII.pdf" target="_blank">Warsztaty z Projektorem</a></li>
-                        <li><a href="pdf/Podstawy DevOps.pdf" target="_blank">Podstawy DevOps</a></li>  
-                        <li><a href="pdf/Wazuh Expert.pdf" target="_blank">Wazuh Expert</a></li>       
-                    </ul>
-                </div>
-
-            </div>
+  <!-- ============ O MNIE ============ -->
+  <section id="o-mnie">
+    <span class="anchor" id="2"></span>
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">o mnie</span>
+        <h2>Bezpieczeństwo od strony operacyjnej i zgodności</h2>
+      </div>
+      <div class="about-grid">
+        <div class="prose reveal">
+          <p>
+            Zawodowo zajmuję się cyberbezpieczeństwem, przede wszystkim <strong>Security Operations,
+            Security Engineering, wdrażaniem i integracją rozwiązań bezpieczeństwa</strong> oraz
+            <strong>Incident Response</strong>. Jestem założycielem <a href="https://vireston.pl/" target="_blank" rel="noopener">Vireston</a>.
+            W ramach firmy realizuję projekty doradcze, wdrożeniowe i audytowe dla firm oraz instytucji.
+          </p>
+          <p>
+            Specjalizuję się w obszarach SIEM, SOAR, EDR/XDR, Detection Engineering, Threat Hunting,
+            Vulnerability Management, Cloud Security, Network Security oraz OT/ICS Security.
+            Łączę praktykę techniczną z perspektywą zgodności. Mam uprawnienia
+            <strong>Lead Auditora ISO/IEC 27001</strong> i wspieram organizacje w przygotowaniu do NIS2 / KSC.
+          </p>
+          <p>
+            Działam w środowisku branżowym. Jestem członkiem (ISC)² Poland Chapter i ISSA Polska, a także
+            społeczności Microsoft Azure User Group Poland i TrendAI Engineers Community (Poland).
+            Regularnie uczestniczę w konferencjach i piszę artykuły oraz materiały edukacyjne
+            o bezpieczeństwie.
+          </p>
         </div>
+
+        <aside class="reveal">
+          <div class="side-block">
+            <h3>// wykształcenie</h3>
+            <ul class="timeline">
+              <li><strong>Cyberbezpieczeństwo i technologie chmurowe</strong><span>studia magisterskie · <a class="link" href="https://w.prz.edu.pl/" target="_blank" rel="noopener">Politechnika Rzeszowska</a></span></li>
+              <li><strong>Cyberbezpieczeństwo i ochrona zasobów informacyjnych</strong><span>studia podyplomowe</span></li>
+              <li><strong>Informatyka</strong><span>studia inżynierskie · Politechnika Rzeszowska</span></li>
+            </ul>
+          </div>
+          <div class="side-block">
+            <h3>// społeczności</h3>
+            <ul class="plain-list">
+              <li>(ISC)² Poland Chapter</li>
+              <li>ISSA Polska</li>
+              <li>Microsoft Azure User Group Poland</li>
+              <li>TrendAI Engineers Community (Poland)</li>
+            </ul>
+          </div>
+        </aside>
+      </div>
     </div>
+  </section>
 
+  <!-- ============ KOMPETENCJE ============ -->
+  <section id="kompetencje">
+    <span class="anchor" id="5"></span>
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">kompetencje</span>
+        <h2>Na czym się znam</h2>
+        <p>Narzędzia i obszary, z którymi pracuję na co dzień: od detekcji i reagowania, przez chmurę, po zgodność z normami.</p>
+      </div>
+      <div class="skills-grid">
+        <article class="skill-card reveal">
+          <span class="tag">secops</span>
+          <h3>Monitoring, detekcja i reagowanie</h3>
+          <p>Budowa i strojenie detekcji, automatyzacja reakcji, obsługa i analiza incydentów.</p>
+          <ul class="chips">
+            <li class="chip">Microsoft Sentinel</li><li class="chip">Splunk</li><li class="chip">Exabeam</li>
+            <li class="chip">Wazuh</li><li class="chip">AlienVault OSSIM</li><li class="chip">SOAR</li>
+            <li class="chip">Incident Response</li><li class="chip">Threat Hunting</li><li class="chip">MITRE ATT&amp;CK</li>
+          </ul>
+        </article>
+        <article class="skill-card reveal">
+          <span class="tag">endpoint · xdr</span>
+          <h3>Ochrona stacji i serwerów</h3>
+          <p>Wdrażanie i konfiguracja platform EDR/XDR, korelacja zdarzeń między warstwami.</p>
+          <ul class="chips">
+            <li class="chip">Microsoft Defender XDR</li><li class="chip">Trend Vision One</li>
+            <li class="chip">EDR</li><li class="chip">XDR</li><li class="chip">Attack Surface Management</li>
+          </ul>
+        </article>
+        <article class="skill-card reveal">
+          <span class="tag">cloud · identity</span>
+          <h3>Bezpieczeństwo chmury Microsoft</h3>
+          <p>Zabezpieczanie Azure i Microsoft 365, tożsamość i dostęp, ochrona informacji.</p>
+          <ul class="chips">
+            <li class="chip">Microsoft Azure</li><li class="chip">Microsoft 365</li><li class="chip">Entra ID</li>
+            <li class="chip">Purview</li><li class="chip">Cloud Security</li>
+          </ul>
+        </article>
+        <article class="skill-card reveal">
+          <span class="tag">network · infra</span>
+          <h3>Sieć i infrastruktura</h3>
+          <p>Segmentacja, firewalle nowej generacji, analiza ruchu i środowiska wirtualne.</p>
+          <ul class="chips">
+            <li class="chip">FortiGate</li><li class="chip">FortiAnalyzer</li><li class="chip">IDS/IPS</li>
+            <li class="chip">Packet Analysis</li><li class="chip">OT/ICS Security</li><li class="chip">Hyper-V</li><li class="chip">VMware</li>
+          </ul>
+        </article>
+        <article class="skill-card reveal">
+          <span class="tag">vuln · offensive</span>
+          <h3>Podatności i testy</h3>
+          <p>Zarządzanie podatnościami i ekspozycją, testy aplikacji webowych, perspektywa red teamu.</p>
+          <ul class="chips">
+            <li class="chip">Vulnerability Management</li><li class="chip">OpenVAS</li><li class="chip">Kali Linux</li>
+            <li class="chip">Web Pentesting</li><li class="chip">Red Teaming</li>
+          </ul>
+        </article>
+        <article class="skill-card reveal">
+          <span class="tag">grc · automation</span>
+          <h3>Zgodność i automatyzacja</h3>
+          <p>Audyty i wdrażanie SZBI według ram bezpieczeństwa, skrypty usprawniające pracę zespołu.</p>
+          <ul class="chips">
+            <li class="chip">ISO/IEC 27001</li><li class="chip">NIS2 / KSC</li><li class="chip">NIST CSF</li>
+            <li class="chip">CIS Controls</li><li class="chip">RODO</li><li class="chip">Python</li>
+            <li class="chip">PowerShell</li><li class="chip">Bash</li><li class="chip">Git</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
 
-    <div class="slide" id="6">
-        <div class="content fifth-content">
-            <div class="container-fluid">
-                <div class="col-md-6">
-                    <div id="map">
-                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2563.1651177044982!2d21.982446276622138!3d50.02700177151434!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x473cfbaefe222183%3A0x6a590633671c25c4!2sWydzia%C5%82%20Elektrotechniki%20i%20Informatyki%20Politechniki%20Rzeszowskiej!5e0!3m2!1spl!2spl!4v1682944144906!5m2!1spl!2spl" width="500" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-                    </div>
-                </div>
+  <!-- ============ PROJEKTY ============ -->
+  <section id="projekty">
+    <span class="anchor" id="4"></span>
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">projekty</span>
+        <h2>Publikacje, materiały i projekty</h2>
+        <p>Wybrane repozytoria z GitHuba: artykuły, książki i materiały o bezpieczeństwie oraz prace dyplomowe.</p>
+      </div>
 
-                <div class="col-md-6">
-                    <form id="contact" action="" method="POST">
-                        <div class="row">
-                            <div class="col-md-12">
-                              <fieldset>
-                                <input name="name" type="text" class="form-control" id="name" placeholder="Imię Nazwisko" required="">
-                              </fieldset>
-                            </div>
-                            <div class="col-md-12">
-                              <fieldset>
-                                <input name="email" type="email" class="form-control" id="email" placeholder="noname@gmail.com" required="" color="#3366FF">
-                              </fieldset>
-                            </div>
-                             <div class="col-md-12">
-                              <fieldset>
-                                <input name="subject" type="text" class="form-control" id="subject" placeholder="Tytuł" required="">
-                              </fieldset>
-                            </div>
-                            <div class="col-md-12">
-                                <fieldset>
-                                  <input name="phone" type="phone" class="form-control" id="phone" placeholder="123456789" required="">
-                                </fieldset>
-                              </div>
-                            <div class="col-md-12">
-                              <fieldset>
-                                <textarea name="message" rows="6" class="form-control" id="message" placeholder="Twoja wiadomość" required=""></textarea>
-                              </fieldset>
-                            </div>
-                            <div class="col-md-12">
-                              <fieldset>
-                                <button type="submit" id="form-submit" class="btn">Wyślij</button>
-                              </fieldset>
-                            </div>
-                        </div>
-                    </form>
-                </div>
+      <div class="projects-grid">
+        <a class="project reveal" href="https://github.com/Danchivskyi/Cyber-Security-Threat_book" target="_blank" rel="noopener">
+          <span class="path">~/cyber-security-threat-book</span>
+          <h3>Książka o zagrożeniach cyberbezpieczeństwa <span class="badge-wip">w trakcie</span></h3>
+          <p>Materiały do przygotowywanej książki o współczesnych zagrożeniach w cyberprzestrzeni.</p>
+          <span class="meta"><span>publikacja</span><span class="go">GitHub ↗</span></span>
+        </a>
+        <a class="project reveal" href="https://github.com/Danchivskyi/SK_BSK_CS_book" target="_blank" rel="noopener">
+          <span class="path">~/sk-bsk-cs-book</span>
+          <h3>Sieci komputerowe i bezpieczeństwo w pigułce</h3>
+          <p>Kompendium zagadnień z sieci komputerowych i bezpieczeństwa w internecie.</p>
+          <span class="meta"><span>publikacja</span><span class="go">GitHub ↗</span></span>
+        </a>
+        <a class="project reveal" href="https://github.com/Danchivskyi/Science-Articles" target="_blank" rel="noopener">
+          <span class="path">~/science-articles</span>
+          <h3>Artykuły naukowe</h3>
+          <p>Moje artykuły naukowe z obszaru bezpieczeństwa systemów i informacji.</p>
+          <span class="meta"><span>Python · research</span><span class="go">GitHub ↗</span></span>
+        </a>
+        <a class="project reveal" href="https://github.com/Danchivskyi/Cybersecurity-tasks" target="_blank" rel="noopener">
+          <span class="path">~/cybersecurity-tasks</span>
+          <h3>Cybersecurity Tasks</h3>
+          <p>Zestaw zadań i rozwiązań z zakresu cyberbezpieczeństwa: praktyczne ćwiczenia i CTF.</p>
+          <span class="meta"><span>Python</span><span class="go">GitHub ↗</span></span>
+        </a>
+        <a class="project reveal" href="https://github.com/Danchivskyi/Rest" target="_blank" rel="noopener">
+          <span class="path">~/rest</span>
+          <h3>Aplikacja webowa z audytem bezpieczeństwa</h3>
+          <p>Kod źródłowy aplikacji webowej wraz z przeprowadzonym audytem informatycznym.</p>
+          <span class="meta"><span>Java · audyt</span><span class="go">GitHub ↗</span></span>
+        </a>
+        <a class="project reveal" href="https://github.com/Danchivskyi/Master-s-Dissertation" target="_blank" rel="noopener">
+          <span class="path">~/masters-dissertation</span>
+          <h3>Praca magisterska</h3>
+          <p>Praca dyplomowa na kierunku Cyberbezpieczeństwo i technologie chmurowe, Politechnika Rzeszowska.</p>
+          <span class="meta"><span>praca dyplomowa</span><span class="go">GitHub ↗</span></span>
+        </a>
+      </div>
 
-            </div>
+      <h3 class="subhead reveal">// wcześniejsze projekty programistyczne</h3>
+      <div class="mini-projects reveal">
+        <a href="https://github.com/Danchivskyi/StudentInfromatyki.github.io" target="_blank" rel="noopener">Projekt inżynierski <small>HTML</small></a>
+        <a href="https://github.com/Danchivskyi/app" target="_blank" rel="noopener">Aplikacja internetowa <small>PHP · JS</small></a>
+        <a href="https://github.com/Danchivskyi/Frontend-Technologies" target="_blank" rel="noopener">Frontend Technologies <small>HTML · CSS · JS</small></a>
+        <a href="https://github.com/Danchivskyi/Grafika_komputerowa" target="_blank" rel="noopener">Grafika komputerowa <small>C++</small></a>
+        <a href="https://github.com/Danchivskyi/Pong" target="_blank" rel="noopener">Gra Pong <small>Python</small></a>
+        <a href="https://github.com/Danchivskyi/Calculator" target="_blank" rel="noopener">Kalkulator <small>Java</small></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CERTYFIKATY ============ -->
+  <section id="certyfikaty">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">certyfikaty</span>
+        <h2>Potwierdzone kompetencje</h2>
+        <p>Każdy certyfikat można otworzyć w formie PDF.</p>
+      </div>
+
+      <div class="cert-groups">
+        <div class="cert-group reveal">
+          <h3>Microsoft <small>12</small></h3>
+          <div class="cert-list">
+            <a class="cert featured" href="pdf/Microsoft%20Certified-SC-100.pdf" target="_blank" rel="noopener"><span class="code">SC-100</span><span class="name">Cybersecurity Architect Expert</span><span class="pdf">PDF</span></a>
+            <a class="cert featured" href="pdf/Microsoft%20365%20Certified%20Administrator%20Expert.pdf" target="_blank" rel="noopener"><span class="code">MS-102</span><span class="name">Microsoft 365 Administrator Expert</span><span class="pdf">PDF</span></a>
+            <a class="cert featured" href="pdf/Certyfikat%20AZ-500.pdf" target="_blank" rel="noopener"><span class="code">AZ-500</span><span class="name">Azure Security Engineer Associate</span><span class="pdf">PDF</span></a>
+            <a class="cert featured" href="pdf/Certyfikat%20SC-200.pdf" target="_blank" rel="noopener"><span class="code">SC-200</span><span class="name">Security Operations Analyst Associate</span><span class="pdf">PDF</span></a>
+            <a class="cert" href="pdf/Microsoft%20Certified%20-%20SC-300.pdf" target="_blank" rel="noopener"><span class="code">SC-300</span><span class="name">Identity and Access Administrator Associate</span><span class="pdf">PDF</span></a>
+            <a class="cert" href="pdf/Information%20Security%20Administartion%20Associate.pdf" target="_blank" rel="noopener"><span class="code">SC-401</span><span class="name">Information Security Administrator Associate</span><span class="pdf">PDF</span></a>
+            <a class="cert" href="pdf/Microsoft%20Certified%20-%20SC-400.pdf" target="_blank" rel="noopener"><span class="code">SC-400</span><span class="name">Information Protection and Compliance Administrator Associate</span><span class="pdf">PDF</span></a>
+            <a class="cert" href="pdf/Microsoft%20Certified%20Azure%20AI%20Engineer%20Associate.pdf" target="_blank" rel="noopener"><span class="code">AI-102</span><span class="name">Azure AI Engineer Associate</span><span class="pdf">PDF</span></a>
+            <a class="cert" href="pdf/Designing%20Microsoft%20Azure%20Infrastructure.pdf" target="_blank" rel="noopener"><span class="code">Azure</span><span class="name">Designing Microsoft Azure Infrastructure</span><span class="pdf">PDF</span></a>
+            <a class="cert" href="pdf/Microsoft%20Certified%20-%20SC-900.pdf" target="_blank" rel="noopener"><span class="code">SC-900</span><span class="name">Security, Compliance, and Identity Fundamentals</span><span class="pdf">PDF</span></a>
+            <a class="cert" href="pdf/Cerificate%20AI-900.pdf" target="_blank" rel="noopener"><span class="code">AI-900</span><span class="name">Azure AI Fundamentals</span><span class="pdf">PDF</span></a>
+            <a class="cert" href="pdf/Certyfikat%20MS-900.pdf" target="_blank" rel="noopener"><span class="code">MS-900</span><span class="name">Microsoft 365 Fundamentals</span><span class="pdf">PDF</span></a>
+          </div>
         </div>
+
+        <div class="cert-group reveal">
+          <h3>Bezpieczeństwo, audyt i testy <small>10</small></h3>
+          <div class="cert-list">
+            <a class="cert featured" href="pdf/ISO27001.pdf" target="_blank" rel="noopener"><span class="code">ISO 27001</span><span class="name">ISO/IEC 27001:2023 Lead Auditor (PN-EN)</span><span class="pdf">PDF</span></a>
+            <a class="cert featured" href="pdf/CompTIA%20Security+%20(SY0-701).pdf" target="_blank" rel="noopener"><span class="code">SY0-701</span><span class="name">CompTIA Security+</span><span class="pdf">PDF</span></a>
+            <a class="cert featured" href="pdf/CRTA-Oleh-Danchivskyi.pdf" target="_blank" rel="noopener"><span class="code">CRTA</span><span class="name">Certified Red Team Analyst</span><span class="pdf">PDF</span></a>
+            <a class="cert" href="pdf/Wazuh%20Expert.pdf" target="_blank" rel="noopener"><span class="code">Wazuh</span><span class="name">Wazuh Expert</span><span class="pdf">PDF</span></a>
+            <a class="cert" href="pdf/Olek_Danczewski_NSE3_FortiGate_7.6_Operator.pdf" target="_blank" rel="noopener"><span class="code">NSE 3</span><span class="name">Fortinet FortiGate 7.6 Operator</span><span class="pdf">PDF</span></a>
+            <a class="cert" href="pdf/Olek_Danczewski_NSE2_Introduction_to_Next_Generation_Firewall_1.0.pdf" target="_blank" rel="noopener"><span class="code">NSE 2</span><span class="name">Fortinet Introduction to Next Generation Firewall</span><span class="pdf">PDF</span></a>
+            <a class="cert" href="pdf/Olek_Danczewski_NSE1_Cybersecurity_and_Cloud_Fundamentals_1.0.pdf" target="_blank" rel="noopener"><span class="code">NSE 1</span><span class="name">Fortinet Cybersecurity and Cloud Fundamentals</span><span class="pdf">PDF</span></a>
+            <a class="cert" href="pdf/GitHub%20Advanced%20Security.pdf" target="_blank" rel="noopener"><span class="code">GHAS</span><span class="name">GitHub Advanced Security</span><span class="pdf">PDF</span></a>
+            <a class="cert" href="pdf/Palo%20Alto%20Network%20Academy.pdf" target="_blank" rel="noopener"><span class="code">PANW</span><span class="name">Palo Alto Networks Cybersecurity Academy</span><span class="pdf">PDF</span></a>
+            <a class="cert" href="pdf/TryHackMe_Cybersecurity_Career_Path.pdf" target="_blank" rel="noopener"><span class="code">THM</span><span class="name">TryHackMe Cybersecurity Career Path</span><span class="pdf">PDF</span></a>
+          </div>
+        </div>
+
+        <div class="cert-group reveal">
+          <h3>TrendAI Vision One™ <small>6</small></h3>
+          <div class="cert-list">
+            <a class="cert" href="pdf/TrendAI%20Vision%20One%20Security%20Operations%20Practitioner.pdf" target="_blank" rel="noopener"><span class="code">SecOps</span><span class="name">Security Operations Practitioner</span><span class="pdf">PDF</span></a>
+            <a class="cert" href="pdf/TrendAI%20Vision%20One™%20Endpoint%20Security%20Practitioner.pdf" target="_blank" rel="noopener"><span class="code">Endpoint</span><span class="name">Endpoint Security Practitioner</span><span class="pdf">PDF</span></a>
+            <a class="cert" href="pdf/Trend%20Vision%20One™%20Cloud%20Security%20Advanced.pdf" target="_blank" rel="noopener"><span class="code">Cloud</span><span class="name">Cloud Security Practitioner</span><span class="pdf">PDF</span></a>
+            <a class="cert" href="pdf/TrendAI%20Visione%20One%20Network%20Security%20Practitioner.pdf" target="_blank" rel="noopener"><span class="code">Network</span><span class="name">Network Security Practitioner</span><span class="pdf">PDF</span></a>
+            <a class="cert" href="pdf/TrendAI%20Vision%20One™%20Cyber%20Risk%20Exposure%20Management%20Practitioner.pdf" target="_blank" rel="noopener"><span class="code">CREM</span><span class="name">Cyber Risk Exposure Management Practitioner</span><span class="pdf">PDF</span></a>
+            <a class="cert" href="pdf/TrendAI%20Vision%20One™%20Platform%20Practitioner.pdf" target="_blank" rel="noopener"><span class="code">Platform</span><span class="name">Platform Practitioner</span><span class="pdf">PDF</span></a>
+          </div>
+        </div>
+
+        <details class="more reveal">
+          <summary>Kursy i szkolenia (17)</summary>
+          <div class="cert-list">
+            <a class="cert" href="pdf/CompTIA%20CySA%20CS0002.pdf" target="_blank" rel="noopener"><span class="code">CySA+</span><span class="name">CompTIA CySA+ Prep: Threat Management</span><span class="pdf">PDF</span></a>
+            <a class="cert" href="pdf/CompTIA%20CySA%20CS0002%20Cert%20Prep%203%20Identity%20and%20Access%20Management.pdf" target="_blank" rel="noopener"><span class="code">CySA+</span><span class="name">CompTIA CySA+ Prep: Identity and Access Management</span><span class="pdf">PDF</span></a>
+            <a class="cert" href="pdf/CompTIA%20CySA%20CS0002%20Cert%20Prep%204%20Software%20and%20Systems%20Security.pdf" target="_blank" rel="noopener"><span class="code">CySA+</span><span class="name">CompTIA CySA+ Prep: Software and Systems Security</span><span class="pdf">PDF</span></a>
+            <a class="cert" href="pdf/CompTIA%20CySA%20CS0002%20Cert%20Prep%206%20Incident%20Response.pdf" target="_blank" rel="noopener"><span class="code">CySA+</span><span class="name">CompTIA CySA+ Prep: Incident Response</span><span class="pdf">PDF</span></a>
+            <a class="cert" href="pdf/CompTIA%20CySA%20CS0002%20Cert%20Prep%207%20Compliance%20and%20Assessment.pdf" target="_blank" rel="noopener"><span class="code">CySA+</span><span class="name">CompTIA CySA+ Prep: Compliance and Assessment</span><span class="pdf">PDF</span></a>
+            <a class="cert" href="pdf/Penetration%20Testing%20Advanced%20Web%20Testing.pdf" target="_blank" rel="noopener"><span class="code">Pentest</span><span class="name">Penetration Testing: Advanced Web Testing</span><span class="pdf">PDF</span></a>
+            <a class="cert" href="pdf/Web%20Security%20SameOrigin%20Policies.pdf" target="_blank" rel="noopener"><span class="code">Web</span><span class="name">Web Security: Same-Origin Policies</span><span class="pdf">PDF</span></a>
+            <a class="cert" href="pdf/Cyber%20Secure%20Coder%20CSC110.pdf" target="_blank" rel="noopener"><span class="code">CSC110</span><span class="name">Cyber Secure Coder</span><span class="pdf">PDF</span></a>
+            <a class="cert" href="pdf/Ethical_hacking.pdf" target="_blank" rel="noopener"><span class="code">Hacking</span><span class="name">Ethical hacking i bezpieczeństwo sieci dla początkujących</span><span class="pdf">PDF</span></a>
+            <a class="cert" href="pdf/Azure%20for%20DevOps%20Continuous%20Integration.pdf" target="_blank" rel="noopener"><span class="code">DevOps</span><span class="name">Azure for DevOps: Continuous Integration</span><span class="pdf">PDF</span></a>
+            <a class="cert" href="pdf/Podstawy%20DevOps.pdf" target="_blank" rel="noopener"><span class="code">DevOps</span><span class="name">Podstawy DevOps</span><span class="pdf">PDF</span></a>
+            <a class="cert" href="pdf/Fundamenty%20sieciowe%20Podstawy%20sieci.pdf" target="_blank" rel="noopener"><span class="code">Sieci</span><span class="name">Fundamenty sieciowe: podstawy sieci</span><span class="pdf">PDF</span></a>
+            <a class="cert" href="pdf/OlehDanchivskyi-Introduction%20to%20-certificate.pdf" target="_blank" rel="noopener"><span class="code">Cisco</span><span class="name">Introduction to Cisco Packet Tracer</span><span class="pdf">PDF</span></a>
+            <a class="cert" href="pdf/ASSETS+%20certificate%20achivement_5_signed.pdf" target="_blank" rel="noopener"><span class="code">ASSETS+</span><span class="name">Cybersecurity Basics</span><span class="pdf">PDF</span></a>
+            <a class="cert" href="pdf/Certyfikat_IAT.pdf" target="_blank" rel="noopener"><span class="code">IAT</span><span class="name">Cyber Training Module: Managers/Employees</span><span class="pdf">PDF</span></a>
+            <a class="cert" href="pdf/Practical%20Help%20Desk.png" target="_blank" rel="noopener"><span class="code">IT</span><span class="name">Practical Help Desk</span><span class="pdf">PNG</span></a>
+            <a class="cert" href="pdf/Certyfikat%20125WZWXVIIII.pdf" target="_blank" rel="noopener"><span class="code">Projektor</span><span class="name">Warsztaty z programem Projektor</span><span class="pdf">PDF</span></a>
+          </div>
+        </details>
+      </div>
     </div>
+  </section>
 
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.2/jquery.min.js"></script>
-    <script>window.jQuery || document.write('<script src="js/vendor/jquery-1.11.2.min.js"><\/script>')</script>
+  <!-- ============ AKTYWNOŚĆ ============ -->
+  <section id="aktywnosc">
+    <span class="anchor" id="3"></span>
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">aktywność</span>
+        <h2>Społeczność, wolontariat i to, co poza pracą</h2>
+        <p>Konferencje, działalność społeczna i sport. Systematyczność z treningów przenoszę też do pracy.</p>
+      </div>
+      <div class="activity-grid">
+        <article class="activity reveal">
+          <a class="img" href="pages/Rozwoj/index.html"><img src="pages/Rozwoj/img/thumbs/1.jpg" alt="Udział w konferencji branżowej" loading="lazy"></a>
+          <div class="body">
+            <span class="tag">rozwój zawodowy</span>
+            <h3>Konferencje i szkolenia</h3>
+            <p>Regularnie biorę udział w konferencjach i wydarzeniach branżowych. Śledzę aktualne zagrożenia i wymieniam doświadczenia z innymi specjalistami.</p>
+            <a class="more-link" href="pages/Rozwoj/index.html">Galeria →</a>
+          </div>
+        </article>
+        <article class="activity reveal">
+          <a class="img" href="pages/kolo.jpg" data-lightbox="saits"><img src="pages/thumbs/kolo.jpg" alt="Koło naukowe Something About IT Security" loading="lazy"></a>
+          <div class="body">
+            <span class="tag">koło naukowe</span>
+            <h3>Something About IT Security PRz</h3>
+            <p>Byłem członkiem <a href="https://saits.prz.edu.pl/" target="_blank" rel="noopener">koła naukowego SAITS</a>. Współorganizowaliśmy coroczną konferencję bezpieczeństwa IT i konkursy dla szkół, a umiejętności rozwijaliśmy na zadaniach CTF.</p>
+            <a class="more-link" href="pages/kolo.jpg" data-lightbox="saits-link">Zdjęcie →</a>
+          </div>
+        </article>
+        <article class="activity reveal">
+          <a class="img" href="pages/Projektor/index.html"><img src="pages/Projektor/img/thumbs/13.jpg" alt="Warsztaty dla dzieci w programie Projektor" loading="lazy"></a>
+          <div class="body">
+            <span class="tag">wolontariat</span>
+            <h3>Program „Projektor”</h3>
+            <p>W programie Polsko-Amerykańskiej Fundacji Wolności prowadziłem praktyczne warsztaty dla dzieci w małych miejscowościach.</p>
+            <a class="more-link" href="pages/Projektor/index.html">Galeria →</a>
+          </div>
+        </article>
+        <article class="activity reveal">
+          <a class="img" href="pages/20.jpg" data-lightbox="erc"><img src="pages/thumbs/20.jpg" alt="Wolontariat na European Rover Challenge" loading="lazy"></a>
+          <div class="body">
+            <span class="tag">wolontariat</span>
+            <h3>European Rover Challenge</h3>
+            <p>Wolontariat na ERC, największym w Europie wydarzeniu kosmicznym, łączącym zawody łazików marsjańskich z pokazami naukowymi.</p>
+            <a class="more-link" href="pages/20.jpg" data-lightbox="erc-link">Zdjęcie →</a>
+          </div>
+        </article>
+        <article class="activity reveal">
+          <a class="img" href="pages/1.jpg" data-lightbox="pck"><img src="pages/thumbs/1.jpg" alt="Wolontariat w Centrum Pomocy Ukrainie PCK" loading="lazy"></a>
+          <div class="body">
+            <span class="tag">wolontariat</span>
+            <h3>Centrum Pomocy Ukrainie PCK</h3>
+            <p>Pomoc w Centrum Pomocy Ukrainie Polskiego Czerwonego Krzyża we współpracy z Politechniką Rzeszowską.</p>
+            <a class="more-link" href="pages/1.jpg" data-lightbox="pck-link">Zdjęcie →</a>
+          </div>
+        </article>
+        <article class="activity reveal">
+          <a class="img" href="pages/Biegi/index.html"><img src="pages/Biegi/img/thumbs/6.jpg" alt="Start w zawodach biegowych" loading="lazy"></a>
+          <div class="body">
+            <span class="tag">sport</span>
+            <h3>Bieganie długodystansowe</h3>
+            <p>Regularne treningi i starty w zawodach, m.in. w Biegu o Puchar Rektora PRz. Przygotowuję się do półmaratonu, a docelowo do maratonu.</p>
+            <a class="more-link" href="pages/Biegi/index.html">Galeria →</a>
+          </div>
+        </article>
+        <article class="activity reveal">
+          <a class="img" href="pages/Podróży/index.html"><img src="pages/Podróży/img/thumbs/1.jpg" alt="Górski krajobraz z podróży" loading="lazy"></a>
+          <div class="body">
+            <span class="tag">podróże</span>
+            <h3>Góry i podróże</h3>
+            <p>Najchętniej wyjeżdżam w góry, dla ciszy i widoków. Lubię też poznawać architekturę i kulturę nowych miast.</p>
+            <a class="more-link" href="pages/Podróży/index.html">Galeria →</a>
+          </div>
+        </article>
+        <article class="activity reveal">
+          <a class="img" href="pages/Sport/index.html"><img src="pages/Sport/sport/thumbs/4.jpg" alt="Mecz piłki nożnej" loading="lazy"></a>
+          <div class="body">
+            <span class="tag">sport</span>
+            <h3>Piłka nożna</h3>
+            <p>Pasja od dzieciństwa. Kilka lat trenowałem w drużynie zawodowej, dziś głównie śledzę taktykę i wyniki.</p>
+            <a class="more-link" href="pages/Sport/index.html">Galeria →</a>
+          </div>
+        </article>
+        <article class="activity reveal">
+          <a class="img" href="pages/boks.jpg" data-lightbox="boks"><img src="pages/thumbs/boks.jpg" alt="Trening bokserski" loading="lazy"></a>
+          <div class="body">
+            <span class="tag">sport</span>
+            <h3>Boks</h3>
+            <p>Regularne treningi bokserskie budują kondycję i uczą koncentracji pod presją. Ta umiejętność przydaje się również przy incydentach.</p>
+            <a class="more-link" href="pages/boks.jpg" data-lightbox="boks-link">Zdjęcie →</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
 
-    <script src="js/vendor/bootstrap.min.js"></script>
+  <!-- ============ KONTAKT ============ -->
+  <section id="kontakt">
+    <span class="anchor" id="6"></span>
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">kontakt</span>
+        <h2>Porozmawiajmy</h2>
+        <p>Szukasz wsparcia w bezpieczeństwie, audytu ISO 27001 albo przygotowania do NIS2? Napisz, odpowiadam zwykle w ciągu jednego dnia roboczego.</p>
+      </div>
+      <div class="contact-grid">
+        <a class="contact-card primary reveal" href="https://vireston.pl/#kontakt" target="_blank" rel="noopener">
+          <span class="tag">vireston.pl ↗</span>
+          <h3>Zapytanie o współpracę</h3>
+          <p>Formularz kontaktowy Vireston: audyty, wdrożenia, SecOps i szkolenia dla firm.</p>
+        </a>
+        <a class="contact-card reveal" href="https://www.linkedin.com/in/danczewski/" target="_blank" rel="noopener">
+          <span class="tag">linkedin ↗</span>
+          <h3>LinkedIn</h3>
+          <p>Doświadczenie zawodowe, rekomendacje i wiadomości bezpośrednie.</p>
+        </a>
+        <a class="contact-card reveal" href="https://github.com/Danchivskyi" target="_blank" rel="noopener">
+          <span class="tag">github ↗</span>
+          <h3>GitHub</h3>
+          <p>Repozytoria z materiałami, publikacjami i projektami.</p>
+        </a>
+      </div>
+    </div>
+  </section>
 
-    <script src="js/datepicker.js"></script>
-    <script src="js/plugins.js"></script>
-    <script src="js/main.js"></script>
+</main>
 
-    <script type="text/javascript">
-        $(document).ready(function () {
-            $('.scroll-link').on('click', function (event) {
-                event.preventDefault();
-                var sectionID = $(this).attr("data-id");
-                scrollToID('#' + sectionID, 750);
-            });
-            $('.scroll-top').on('click', function (event) {
-                event.preventDefault();
-                $('html, body').animate({ scrollTop: 0 }, 'slow');
-            });
-            $('#nav-toggle').on('click', function (event) {
-                event.preventDefault();
-                $('#main-nav').toggleClass("open");
-            });
-        });
-        function scrollToID(id, speed) {
-            var offSet = 0;
-            var targetOffset = $(id).offset().top - offSet;
-            var mainNav = $('#main-nav');
-            $('html,body').animate({ scrollTop: targetOffset }, speed);
-            if (mainNav.hasClass("open")) {
-                mainNav.css("height", "1px").removeClass("in").addClass("collapse");
-                mainNav.removeClass("open");
-            }
-        }
-        if (typeof console === "undefined") {
-            console = {
-                log: function () { }
-            };
-        }
-    </script>
+<footer>
+  <div class="wrap">
+    <span>© 2026 Olek Danczewski</span>
+    <span><a href="https://vireston.pl/" target="_blank" rel="noopener">Vireston</a> · <a href="https://www.linkedin.com/in/danczewski/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/Danchivskyi" target="_blank" rel="noopener">GitHub</a></span>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
 </body>
-
 </html>

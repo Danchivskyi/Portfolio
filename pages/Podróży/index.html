@@ -1,214 +1,101 @@
 <!DOCTYPE html>
-<html>
-  <head>
-    <meta charset="UTF-8">
-    <title>Moje Zdjęcia</title>
-    <style>
-      /* Style dla elementów strony */
-      body {
-        font-family: sans-serif;
-        margin: 0;
-        padding: 0;
-        background-image: url(../pages/Podróże/img/podrozy.jpg);
-			  background-size: cover;
-			  background-position: center;
-			  background-repeat: no-repeat;
-      }
-      h1 {
-        text-align: center;
-        margin-top: 50px;
-      }
-      #gallery {
-        display: flex;
-        flex-wrap: wrap;
-        justify-content: center;
-        margin: 50px;
-      }
-      .photo {
-        margin: 10px;
-        max-width: 300px;
-        box-shadow: 0 0 5px rgba(0, 0, 0, 0.3);
-      }
-      .photo img {
-        width: 100%;
-        height: auto;
-      }
-      .photo:hover {
-        transform: scale(1.1);
-        transition: transform 0.5s ease-in-out;
-        cursor: pointer;
-      }
-    </style>
-  </head>
-  <body>
-    <h1>Moje Zdjęcia</h1>
-    <div id="gallery">
-      <div class="photo">
-        <img src="img/1.jpg" alt="zdjęcie 1" onclick="enlarge(this)">
-      </div>
-      <div class="photo">
-        <img src="img/2.jpg" alt="zdjęcie 2" onclick="enlarge(this)">
-      </div>
-      <div class="photo">
-        <img src="img/3.png" alt="zdjęcie 3" onclick="enlarge(this)">
-      </div>
-      <div class="photo">
-        <img src="img/4.jpg" alt="zdjęcie 4" onclick="enlarge(this)">
-      </div>
-      <div class="photo">
-        <img src="img/5.jpg" alt="zdjęcie 5" onclick="enlarge(this)">
-      </div>
-      <div class="photo">
-        <img src="img/6.jpg" alt="zdjęcie 6" onclick="enlarge(this)">
-      </div>
-      <div class="photo">
-        <img src="img/7.jpg" alt="zdjęcie 7" onclick="enlarge(this)">
-      </div>
-      <div class="photo">
-        <img src="img/8.jpg" alt="zdjęcie 8" onclick="enlarge(this)">
-      </div>
-      <div class="photo">
-        <img src="img/9.jpg" alt="zdjęcie 9" onclick="enlarge(this)">
-      </div>
-      <div class="photo">
-        <img src="img/10.jpg" alt="zdjęcie 10" onclick="enlarge(this)">
-      </div>
-      <div class="photo">
-        <img src="img/12.jpg" alt="zdjęcie 11" onclick="enlarge(this)">
-      </div>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Góry i podróże — Olek Danczewski</title>
+<meta name="description" content="Szczyty, szlaki i miasta, które udało mi się odwiedzić.">
+<meta name="theme-color" content="#0a0e12">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Przejdź do treści</a>
 
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="logo" href="../../index.html">
+      <span class="logo-mark" aria-hidden="true">OD</span>
+      Olek Danczewski
+    </a>
+    <a class="nav-cta" href="https://vireston.pl/" target="_blank" rel="noopener">vireston.pl ↗</a>
+  </div>
+</header>
 
-      <div class="photo">
-        <img src="img/16.JPG" alt="zdjęcie 16" onclick="enlarge(this)">
-      </div>
-      <div class="photo">
-        <img src="img/17.JPG" alt="zdjęcie 17" onclick="enlarge(this)">
-      </div>
-      <div class="photo">
-        <img src="img/18.JPG" alt="zdjęcie 18" onclick="enlarge(this)">
-      </div>
-      <div class="photo">
-        <img src="img/13.jpg" alt="zdjęcie 13" onclick="enlarge(this)">
-      </div>
-      <div class="photo">
-        <img src="img/14.jpg" alt="zdjęcie 14" onclick="enlarge(this)">
-      </div>
-      <div class="photo">
-        <img src="img/15.jpg" alt="zdjęcie 15" onclick="enlarge(this)">
-      </div>
-      <div class="photo">
-        <img src="img/19.JPG" alt="zdjęcie 19" onclick="enlarge(this)">
-      </div>
-      <div class="photo">
-        <img src="img/20.jpg" alt="zdjęcie 20" onclick="enlarge(this)">
-      </div>
-      <div class="photo">
-        <img src="img/21.JPG" alt="zdjęcie 21" onclick="enlarge(this)">
-      </div>
-      <div class="photo">
-        <img src="img/22.JPG" alt="zdjęcie 22" onclick="enlarge(this)">
-      </div>
-      <div class="photo">
-        <img src="img/23.jpg" alt="zdjęcie 23" onclick="enlarge(this)">
-      </div>
-      <div class="photo">
-        <img src="img/24.jpg" alt="zdjęcie 24" onclick="enlarge(this)">
-      </div>
-      <div class="photo">
-        <img src="img/25.jpg" alt="zdjęcie 25" onclick="enlarge(this)">
-      </div>
-      <div class="photo">
-        <img src="img/26.JPG" alt="zdjęcie 26" onclick="enlarge(this)">
-      </div>
-      <div class="photo">
-        <img src="img/27.JPG" alt="zdjęcie 27" onclick="enlarge(this)">
-      </div>
-      <div class="photo">
-        <img src="img/28.jpg" alt="zdjęcie 28" onclick="enlarge(this)">
-      </div>
-      <div class="photo">
-        <img src="img/29.png" alt="zdjęcie 29" onclick="enlarge(this)">
-      </div>
+<main id="main" class="wrap">
+  <div class="gallery-head">
+    <a class="back" href="../../index.html#aktywnosc">← Wróć do portfolio</a>
+    <h1>Góry i podróże</h1>
+    <p>Szczyty, szlaki i miasta, które udało mi się odwiedzić.</p>
+  </div>
+  <div class="gallery">
+    <a href="img/1.jpg" data-lightbox="g"><img src="img/thumbs/1.jpg" alt="Góry i podróże — zdjęcie 1" loading="lazy"></a>
+    <a href="img/2.jpg" data-lightbox="g"><img src="img/thumbs/2.jpg" alt="Góry i podróże — zdjęcie 2" loading="lazy"></a>
+    <a href="img/3.png" data-lightbox="g"><img src="img/thumbs/3.jpg" alt="Góry i podróże — zdjęcie 3" loading="lazy"></a>
+    <a href="img/4.jpg" data-lightbox="g"><img src="img/thumbs/4.jpg" alt="Góry i podróże — zdjęcie 4" loading="lazy"></a>
+    <a href="img/5.jpg" data-lightbox="g"><img src="img/thumbs/5.jpg" alt="Góry i podróże — zdjęcie 5" loading="lazy"></a>
+    <a href="img/6.jpg" data-lightbox="g"><img src="img/thumbs/6.jpg" alt="Góry i podróże — zdjęcie 6" loading="lazy"></a>
+    <a href="img/7.jpg" data-lightbox="g"><img src="img/thumbs/7.jpg" alt="Góry i podróże — zdjęcie 7" loading="lazy"></a>
+    <a href="img/8.jpg" data-lightbox="g"><img src="img/thumbs/8.jpg" alt="Góry i podróże — zdjęcie 8" loading="lazy"></a>
+    <a href="img/9.jpg" data-lightbox="g"><img src="img/thumbs/9.jpg" alt="Góry i podróże — zdjęcie 9" loading="lazy"></a>
+    <a href="img/10.jpg" data-lightbox="g"><img src="img/thumbs/10.jpg" alt="Góry i podróże — zdjęcie 10" loading="lazy"></a>
+    <a href="img/12.jpg" data-lightbox="g"><img src="img/thumbs/12.jpg" alt="Góry i podróże — zdjęcie 11" loading="lazy"></a>
+    <a href="img/16.JPG" data-lightbox="g"><img src="img/thumbs/16.jpg" alt="Góry i podróże — zdjęcie 12" loading="lazy"></a>
+    <a href="img/17.JPG" data-lightbox="g"><img src="img/thumbs/17.jpg" alt="Góry i podróże — zdjęcie 13" loading="lazy"></a>
+    <a href="img/18.JPG" data-lightbox="g"><img src="img/thumbs/18.jpg" alt="Góry i podróże — zdjęcie 14" loading="lazy"></a>
+    <a href="img/13.jpg" data-lightbox="g"><img src="img/thumbs/13.jpg" alt="Góry i podróże — zdjęcie 15" loading="lazy"></a>
+    <a href="img/14.jpg" data-lightbox="g"><img src="img/thumbs/14.jpg" alt="Góry i podróże — zdjęcie 16" loading="lazy"></a>
+    <a href="img/15.jpg" data-lightbox="g"><img src="img/thumbs/15.jpg" alt="Góry i podróże — zdjęcie 17" loading="lazy"></a>
+    <a href="img/19.JPG" data-lightbox="g"><img src="img/thumbs/19.jpg" alt="Góry i podróże — zdjęcie 18" loading="lazy"></a>
+    <a href="img/20.jpg" data-lightbox="g"><img src="img/thumbs/20.jpg" alt="Góry i podróże — zdjęcie 19" loading="lazy"></a>
+    <a href="img/21.JPG" data-lightbox="g"><img src="img/thumbs/21.jpg" alt="Góry i podróże — zdjęcie 20" loading="lazy"></a>
+    <a href="img/22.JPG" data-lightbox="g"><img src="img/thumbs/22.jpg" alt="Góry i podróże — zdjęcie 21" loading="lazy"></a>
+    <a href="img/23.jpg" data-lightbox="g"><img src="img/thumbs/23.jpg" alt="Góry i podróże — zdjęcie 22" loading="lazy"></a>
+    <a href="img/24.jpg" data-lightbox="g"><img src="img/thumbs/24.jpg" alt="Góry i podróże — zdjęcie 23" loading="lazy"></a>
+    <a href="img/25.jpg" data-lightbox="g"><img src="img/thumbs/25.jpg" alt="Góry i podróże — zdjęcie 24" loading="lazy"></a>
+    <a href="img/26.JPG" data-lightbox="g"><img src="img/thumbs/26.jpg" alt="Góry i podróże — zdjęcie 25" loading="lazy"></a>
+    <a href="img/27.JPG" data-lightbox="g"><img src="img/thumbs/27.jpg" alt="Góry i podróże — zdjęcie 26" loading="lazy"></a>
+    <a href="img/28.jpg" data-lightbox="g"><img src="img/thumbs/28.jpg" alt="Góry i podróże — zdjęcie 27" loading="lazy"></a>
+    <a href="img/29.png" data-lightbox="g"><img src="img/thumbs/29.jpg" alt="Góry i podróże — zdjęcie 28" loading="lazy"></a>
+    <a href="img/30.jpg" data-lightbox="g"><img src="img/thumbs/30.jpg" alt="Góry i podróże — zdjęcie 29" loading="lazy"></a>
+    <a href="img/31.jpg" data-lightbox="g"><img src="img/thumbs/31.jpg" alt="Góry i podróże — zdjęcie 30" loading="lazy"></a>
+    <a href="img/32.jpg" data-lightbox="g"><img src="img/thumbs/32.jpg" alt="Góry i podróże — zdjęcie 31" loading="lazy"></a>
+    <a href="img/33.jpg" data-lightbox="g"><img src="img/thumbs/33.jpg" alt="Góry i podróże — zdjęcie 32" loading="lazy"></a>
+    <a href="img/34.jpg" data-lightbox="g"><img src="img/thumbs/34.jpg" alt="Góry i podróże — zdjęcie 33" loading="lazy"></a>
+    <a href="img/35.jpg" data-lightbox="g"><img src="img/thumbs/35.jpg" alt="Góry i podróże — zdjęcie 34" loading="lazy"></a>
+    <a href="img/36.jpg" data-lightbox="g"><img src="img/thumbs/36.jpg" alt="Góry i podróże — zdjęcie 35" loading="lazy"></a>
+    <a href="img/37.jpg" data-lightbox="g"><img src="img/thumbs/37.jpg" alt="Góry i podróże — zdjęcie 36" loading="lazy"></a>
+    <a href="img/38.jpg" data-lightbox="g"><img src="img/thumbs/38.jpg" alt="Góry i podróże — zdjęcie 37" loading="lazy"></a>
+    <a href="img/39.jpg" data-lightbox="g"><img src="img/thumbs/39.jpg" alt="Góry i podróże — zdjęcie 38" loading="lazy"></a>
+    <a href="img/40.jpg" data-lightbox="g"><img src="img/thumbs/40.jpg" alt="Góry i podróże — zdjęcie 39" loading="lazy"></a>
+    <a href="img/41.jpg" data-lightbox="g"><img src="img/thumbs/41.jpg" alt="Góry i podróże — zdjęcie 40" loading="lazy"></a>
+    <a href="img/42.jpg" data-lightbox="g"><img src="img/thumbs/42.jpg" alt="Góry i podróże — zdjęcie 41" loading="lazy"></a>
+    <a href="img/43.jpg" data-lightbox="g"><img src="img/thumbs/43.jpg" alt="Góry i podróże — zdjęcie 42" loading="lazy"></a>
+    <a href="img/44.jpg" data-lightbox="g"><img src="img/thumbs/44.jpg" alt="Góry i podróże — zdjęcie 43" loading="lazy"></a>
+    <a href="img/45.jpg" data-lightbox="g"><img src="img/thumbs/45.jpg" alt="Góry i podróże — zdjęcie 44" loading="lazy"></a>
+    <a href="img/46.jpg" data-lightbox="g"><img src="img/thumbs/46.jpg" alt="Góry i podróże — zdjęcie 45" loading="lazy"></a>
+    <a href="img/47.jpg" data-lightbox="g"><img src="img/thumbs/47.jpg" alt="Góry i podróże — zdjęcie 46" loading="lazy"></a>
+    <a href="img/48.jpg" data-lightbox="g"><img src="img/thumbs/48.jpg" alt="Góry i podróże — zdjęcie 47" loading="lazy"></a>
+    <a href="img/49.jpg" data-lightbox="g"><img src="img/thumbs/49.jpg" alt="Góry i podróże — zdjęcie 48" loading="lazy"></a>
+    <a href="img/50.jpg" data-lightbox="g"><img src="img/thumbs/50.jpg" alt="Góry i podróże — zdjęcie 49" loading="lazy"></a>
+    <a href="img/51.jpg" data-lightbox="g"><img src="img/thumbs/51.jpg" alt="Góry i podróże — zdjęcie 50" loading="lazy"></a>
+    <a href="img/52.jpg" data-lightbox="g"><img src="img/thumbs/52.jpg" alt="Góry i podróże — zdjęcie 51" loading="lazy"></a>
+    <a href="img/53.jpg" data-lightbox="g"><img src="img/thumbs/53.jpg" alt="Góry i podróże — zdjęcie 52" loading="lazy"></a>
+  </div>
+</main>
 
-      <div class="photo">
-        <img src="img/30.JPG" alt="zdjęcie 30" onclick="enlarge(this)">
-      </div>
-      <div class="photo">
-        <img src="img/31.JPG" alt="zdjęcie 31" onclick="enlarge(this)">
-      </div>
-      <div class="photo">
-        <img src="img/32.JPG" alt="zdjęcie 32" onclick="enlarge(this)">
-      </div>
-      <div class="photo">
-        <img src="img/33.jpg" alt="zdjęcie 33" onclick="enlarge(this)">
-      </div>
-      <div class="photo">
-        <img src="img/34.jpg" alt="zdjęcie 34" onclick="enlarge(this)">
-      </div>
-      <div class="photo">
-        <img src="img/35.jpg" alt="zdjęcie 35" onclick="enlarge(this)">
-      </div>
-      <div class="photo">
-        <img src="img/36.JPG" alt="zdjęcie 36" onclick="enlarge(this)">
-      </div>
-      <div class="photo">
-        <img src="img/37.jpg" alt="zdjęcie 37" onclick="enlarge(this)">
-      </div>
-      <div class="photo">
-        <img src="img/38.JPG" alt="zdjęcie 38" onclick="enlarge(this)">
-      </div>
-      <div class="photo">
-        <img src="img/39.JPG" alt="zdjęcie 39" onclick="enlarge(this)">
-      </div>
-      <div class="photo">
-        <img src="img/40.jpg" alt="zdjęcie 40" onclick="enlarge(this)">
-      </div>
-      <div class="photo">
-        <img src="img/41.jpg" alt="zdjęcie 41" onclick="enlarge(this)">
-      </div>
-      <div class="photo">
-        <img src="img/42.jpg" alt="zdjęcie 42" onclick="enlarge(this)">
-      </div>
-      <div class="photo">
-        <img src="img/43.JPG" alt="zdjęcie 43" onclick="enlarge(this)">
-      </div>
-      <div class="photo">
-        <img src="img/44.JPG" alt="zdjęcie 44" onclick="enlarge(this)">
-      </div>
-      <div class="photo">
-        <img src="img/45.jpg" alt="zdjęcie 45" onclick="enlarge(this)">
-      </div>
-      <div class="photo">
-        <img src="img/46.jpg" alt="zdjęcie 46" onclick="enlarge(this)">
-      </div>
-      <div class="photo">
-        <img src="img/47.jpg" alt="zdjęcie 47" onclick="enlarge(this)">
-      </div>
-      <div class="photo">
-        <img src="img/48.jpg" alt="zdjęcie 48" onclick="enlarge(this)">
-      </div>
-      <div class="photo">
-        <img src="img/49.jpg" alt="zdjęcie 49" onclick="enlarge(this)">
-      </div>
-      <div class="photo">
-        <img src="img/50.jpg" alt="zdjęcie 50" onclick="enlarge(this)">
-      </div>
-      <div class="photo">
-        <img src="img/51.jpg" alt="zdjęcie 51" onclick="enlarge(this)">
-      </div>
-      <div class="photo">
-        <img src="img/52.jpg" alt="zdjęcie 52" onclick="enlarge(this)">
-      </div>
-      <div class="photo">
-        <img src="img/53.jpg" alt="zdjęcie 53" onclick="enlarge(this)">
-      </div>
-    </div>
-    <script>
-      function enlarge(photo) {
-        var imgSrc = photo.src;
-        var enlargedImg = window.open("", "enlargedImg", "height=600,width=600");
-        enlargedImg.document.write("<html><head><title>Moje Zdjęcia</title></head><body style='background-color: black; margin: 0;'><img src='" + imgSrc + "' style='max-width: 100%; max-height: 100%; margin: auto; display: block;'></body></html>");
-      }
-    </script>
-  </body>
+<footer>
+  <div class="wrap">
+    <span>© 2026 Olek Danczewski</span>
+    <span><a href="../../index.html">Portfolio</a> · <a href="https://vireston.pl/" target="_blank" rel="noopener">Vireston</a></span>
+  </div>
+</footer>
+
+<script src="../../assets/js/main.js"></script>
+</body>
 </html>
