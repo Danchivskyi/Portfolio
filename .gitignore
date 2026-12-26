@@ -1,0 +1,3 @@
+# Diplomas contain personal data - keep them local only
+/pdf/Dyplom*
+/pdf/Świadectwo*
